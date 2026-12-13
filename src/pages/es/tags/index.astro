@@ -13,7 +13,10 @@ import config from "@/config";
 const locale = "es";
 const t = useTranslations(locale);
 
-const posts = await getCollection("posts", ({ data }) => !data.draft);
+const posts = await getCollection(
+  "posts",
+  ({ data }) => import.meta.env.DEV || !data.draft
+);
 const tags = getUniqueTags(posts, locale);
 ---
 
