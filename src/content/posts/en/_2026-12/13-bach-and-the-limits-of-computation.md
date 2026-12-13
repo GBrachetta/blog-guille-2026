@@ -5,7 +5,7 @@ description: "In Contrapunctus VII, Bach stretches, inverts, and overlaps a fugu
 slug: bach-and-the-limits-of-computation
 pubDatetime: 2026-12-13T10:00:00+01:00
 featured: false
-draft: true
+draft: false
 tags:
   - music
   - software
