@@ -3,16 +3,16 @@ author: Guillermo Brachetta
 title: "Moving Home Assistant Without Making the House Forget"
 description: "A careful Home Assistant migration: take a fresh backup, move the network identity, restore, test, and keep a rollback path."
 slug: moving-home-assistant-without-forgetting
-pubDatetime: 2027-01-18T10:00:00+01:00
+pubDatetime: 2027-01-20T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "technology"
   - "homelab"
-ogImage: ../../../../assets/images/2027-01/18.png
+ogImage: ../../../../assets/images/2027-01/20.png
 ---
 
-![Wordless assembly instructions: the little house moves from the old box to a drive and then to the new one, with one screw left over](@/assets/images/2027-01/18.png)
+![Wordless assembly instructions: the little house moves from the old box to a drive and then to the new one, with one screw left over](@/assets/images/2027-01/20.png)
 
 I have already written about what Home Assistant does in my house. This is about the less glamorous question of moving it from one computer to another without teaching the house everything again.
 

@@ -4,16 +4,16 @@ title: "Mudar las cámaras sin volver a configurar HomeKit"
 description: "Cómo mudé Scrypted a su propio contenedor sin vincular de nuevo las cámaras, y le di acceso a los gráficos Intel para el video."
 slug: mudar-camaras-sin-reconfigurar-homekit
 translationOf: moving-cameras-without-repairing-homekit
-pubDatetime: 2027-02-01T10:00:00+01:00
+pubDatetime: 2027-02-03T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "tecnología"
   - "homelab"
-ogImage: ../../../../assets/images/2027-02/01.png
+ogImage: ../../../../assets/images/2027-02/03.png
 ---
 
-![Expediente policial francés, "Dossier H.264": Scrypted se mudó del Synology a Proxmox, las cámaras lo reconocieron y HomeKit no notó nada](@/assets/images/2027-02/01.png)
+![Expediente policial francés, "Dossier H.264": Scrypted se mudó del Synology a Proxmox, las cámaras lo reconocieron y HomeKit no notó nada](@/assets/images/2027-02/03.png)
 
 Lo difícil de un sistema de cámaras no son las cámaras. Es todo lo que tienen enganchado. En casa, Scrypted hace de puente entre las cámaras, HomeKit, la red local y las aplicaciones con las que miramos quién está en la puerta. Si lo mudás a él, tenés que mudar también todas esas relaciones.
 

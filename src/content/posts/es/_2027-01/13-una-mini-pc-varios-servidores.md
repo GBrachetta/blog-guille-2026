@@ -4,16 +4,16 @@ title: "Una mini PC, varios servidores diminutos"
 description: "Cómo Proxmox me deja darle a cada servicio su propio espacio en una sola computadora: Home Assistant, Plex, Scrypted y Docker."
 slug: una-mini-pc-varios-servidores
 translationOf: one-mini-pc-several-servers
-pubDatetime: 2027-01-11T10:00:00+01:00
+pubDatetime: 2027-01-13T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "tecnología"
   - "homelab"
-ogImage: ../../../../assets/images/2027-01/11.png
+ogImage: ../../../../assets/images/2027-01/13.png
 ---
 
-![Plano de arquitecto de una mini PC como si fuera un departamento, con un ambiente para Home Assistant, otro para Scrypted, otro para Plex y otro para Docker, unidos por un pasillo que es Proxmox](@/assets/images/2027-01/11.png)
+![Plano de arquitecto de una mini PC como si fuera un departamento, con un ambiente para Home Assistant, otro para Scrypted, otro para Plex y otro para Docker, unidos por un pasillo que es Proxmox](@/assets/images/2027-01/13.png)
 
 Cuando llegó la mini PC, lo primero que me tentó fue instalarle todo encima y listo. Habría andado bárbaro unos cinco minutos, hasta la pregunta que se hace tarde o temprano cualquiera que tenga un servidor en casa: ¿y ahora qué rompí?
 

@@ -3,16 +3,16 @@ author: Guillermo Brachetta
 title: "When the Power Goes Out, the Servers Need a Plan"
 description: "A Synology UPS server, NUT on Proxmox, graceful guest shutdown and automatic restart are the pieces of my power-failure plan."
 slug: when-the-power-goes-out
-pubDatetime: 2027-02-15T10:00:00+01:00
+pubDatetime: 2027-02-17T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "technology"
   - "homelab"
-ogImage: ../../../../assets/images/2027-02/15.png
+ogImage: ../../../../assets/images/2027-02/17.png
 ---
 
-![German station departure board during a power cut: Plex, Immich and the other services leave in order, and the NAS is the last train](@/assets/images/2027-02/15.png)
+![German station departure board during a power cut: Plex, Immich and the other services leave in order, and the NAS is the last train](@/assets/images/2027-02/17.png)
 
 A power cut is an inconvenient time to discover that the computer holding your home automation, camera service, media server and document archive has no shutdown plan.
 

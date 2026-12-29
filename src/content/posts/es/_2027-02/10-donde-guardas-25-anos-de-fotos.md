@@ -4,16 +4,16 @@ title: "¿Dónde guardás 25 años de fotos?"
 description: "Immich corre en la mini PC, los originales viven en el NAS y, ya que estaba, me puse a limpiar la colección."
 slug: donde-guardas-25-anos-de-fotos
 translationOf: where-do-you-put-25-years-of-photos
-pubDatetime: 2027-02-08T10:00:00+01:00
+pubDatetime: 2027-02-10T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "tecnología"
   - "homelab"
-ogImage: ../../../../assets/images/2027-02/08.png
+ogImage: ../../../../assets/images/2027-02/10.png
 ---
 
-![Hoja de contactos de 35 mm marcada con lápiz graso: cuatro atardeceres iguales, un dedo, la luna diminuta, una maraña de cables, un clave y una torta de 25 años](@/assets/images/2027-02/08.png)
+![Hoja de contactos de 35 mm marcada con lápiz graso: cuatro atardeceres iguales, un dedo, la luna diminuta, una maraña de cables, un clave y una torta de 25 años](@/assets/images/2027-02/10.png)
 
 Una colección de fotos te pide dos cosas que no se llevan bien. Para buscar y navegar querés algo rápido, con la base de datos en un buen disco. Para guardar los originales querés lugar, muchísimo lugar, y en lo posible donde ya haya copias de seguridad. Meter todo en un solo disco es lo más fácil de explicar, pero no siempre es lo mejor.
 

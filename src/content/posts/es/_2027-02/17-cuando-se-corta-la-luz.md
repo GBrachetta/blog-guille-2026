@@ -4,16 +4,16 @@ title: "Cuando se corta la luz, los servidores necesitan un plan"
 description: "Un UPS, un NAS que avisa, un Proxmox que se apaga con calma y una mini PC que vuelve sola. En teoría."
 slug: cuando-se-corta-la-luz
 translationOf: when-the-power-goes-out
-pubDatetime: 2027-02-15T10:00:00+01:00
+pubDatetime: 2027-02-17T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "tecnología"
   - "homelab"
-ogImage: ../../../../assets/images/2027-02/15.png
+ogImage: ../../../../assets/images/2027-02/17.png
 ---
 
-![Tablero de partidas de una estación alemana en pleno corte de luz: Plex, Immich y los demás servicios salen en orden, y el NAS es el último tren](@/assets/images/2027-02/15.png)
+![Tablero de partidas de una estación alemana en pleno corte de luz: Plex, Immich y los demás servicios salen en orden, y el NAS es el último tren](@/assets/images/2027-02/17.png)
 
 El peor momento para descubrir que no tenés un plan para los cortes de luz es durante un corte de luz. Sobre todo si de una sola computadora dependen la domótica, las cámaras, las películas y los documentos.
 

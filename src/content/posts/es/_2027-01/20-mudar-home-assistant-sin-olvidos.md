@@ -4,16 +4,16 @@ title: "Mudar Home Assistant sin que la casa se olvide de todo"
 description: "Cómo mudé Home Assistant a otra máquina: copia, misma dirección de red, restauración, pruebas y un camino de vuelta por si salía mal."
 slug: mudar-home-assistant-sin-olvidos
 translationOf: moving-home-assistant-without-forgetting
-pubDatetime: 2027-01-18T10:00:00+01:00
+pubDatetime: 2027-01-20T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "tecnología"
   - "homelab"
-ogImage: ../../../../assets/images/2027-01/18.png
+ogImage: ../../../../assets/images/2027-01/20.png
 ---
 
-![Instrucciones de armado sin palabras: la casita pasa del equipo viejo a un disco y de ahí al nuevo, y al final sobra un tornillo](@/assets/images/2027-01/18.png)
+![Instrucciones de armado sin palabras: la casita pasa del equipo viejo a un disco y de ahí al nuevo, y al final sobra un tornillo](@/assets/images/2027-01/20.png)
 
 Ya les conté (con lujo de detalles, me temo) todo lo que hace Home Assistant en casa. Hoy toca algo menos vistoso: cómo mudarlo de una computadora a otra sin tener que enseñarle todo de nuevo.
 

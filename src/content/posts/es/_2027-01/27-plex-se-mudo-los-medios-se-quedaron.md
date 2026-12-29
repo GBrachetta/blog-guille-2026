@@ -4,16 +4,16 @@ title: "El servidor de medios se mudó. Las películas no."
 description: "Plex pasó del NAS a su propio contenedor en Proxmox, y las películas ni se movieron."
 slug: plex-se-mudo-los-medios-se-quedaron
 translationOf: plex-moved-media-stayed-put
-pubDatetime: 2027-01-25T10:00:00+01:00
+pubDatetime: 2027-01-27T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "tecnología"
   - "homelab"
-ogImage: ../../../../assets/images/2027-01/25.png
+ogImage: ../../../../assets/images/2027-01/27.png
 ---
 
-![Afiche de cine italiano, "Via col NAS": la mini PC proyecta la película y los rollos siguen guardados en el NAS](@/assets/images/2027-01/25.png)
+![Afiche de cine italiano, "Via col NAS": la mini PC proyecta la película y los rollos siguen guardados en el NAS](@/assets/images/2027-01/27.png)
 
 Cuando mudé Plex, las películas se quedaron donde estaban. Mudarlas también habría convertido un cambio chico en un fin de semana entero mirando una barra de progreso, y el Synology podía seguir guardándolas sin ningún problema.
 
