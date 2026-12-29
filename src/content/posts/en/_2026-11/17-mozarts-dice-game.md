@@ -11,8 +11,10 @@ tags:
   - harpsichord
   - software
   - javascript
-ogImage: ../../../../assets/images/2026-11/dice-game.png
+ogImage: ../../../../assets/images/2026-11/17-musical-dice.png
 ---
+
+![Lid of a 1960s board game called "Musical Dice", with two dice that have notes for pips. It promises 8,916,100,448,256 minuets, for one player plus neighbours, aged 8 to 270, and 17 million years of play. Composer not included](@/assets/images/2026-11/17-musical-dice.png)
 
 In the 18th century, there was a popular parlor trick called a _Musikalisches Würfelspiel_, or Musical Dice Game. The most famous one was published in 1792 and attributed to Mozart. The idea is simple: you have a stack of short musical fragments and a table of numbers. You roll two dice for each bar, look up the corresponding fragment in the table, and put together a piece of music without needing to know anything about composition.
 
@@ -20,7 +22,7 @@ A while ago, I went looking for a good version of it online. Most of the ones I 
 
 Since I spend half my life around early music and the other half writing code, I figured I could build a better one. That became [Musical Dice](https://gbrachetta.github.io/Musical-Dice/).
 
-![Musical Dice](@/assets/images/2026-11/dice-game.png)
+![The Musical Dice app: twelve original minuets and a grid for choosing the fragments. Some minuets are switched off here, so it shows fewer combinations](@/assets/images/2026-11/dice-game.png)
 
 ## Writing the music first
 
