@@ -14,7 +14,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/18.png
 ---
 
-![Image](@/assets/images/2026-11/18.png)
+![An ordinary light switch on display in a museum, behind a cord. The label reads: plastic, copper and human effort, last pressed six months ago](@/assets/images/2026-11/18.png)
 
 If you want the exact moment my dignity as a functioning adult collapsed, I can give you the date.
 

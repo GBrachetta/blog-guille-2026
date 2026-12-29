@@ -15,7 +15,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/18.png
 ---
 
-![Image](@/assets/images/2026-11/18.png)
+![Una tecla de luz común expuesta en un museo, detrás de un cordón. El cartel dice: plástico, cobre y esfuerzo humano, apretada por última vez hace seis meses](@/assets/images/2026-11/18.png)
 
 Si querés saber el momento exacto en el que colapsó mi dignidad como adulto funcional, te puedo dar la fecha con precisión.
 
