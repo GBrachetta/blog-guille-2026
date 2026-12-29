@@ -19,6 +19,15 @@ export const postSlugsEnToEs: Record<string, string> = {
   "why-i-built-this-blog-with-astro": "por-que-construi-este-blog-con-astro",
   "bach-and-the-limits-of-computation": "bach-y-los-limites-de-la-computacion",
   "from-the-harpsichord-to-the-terminal": "del-clave-a-la-terminal",
+  "a-mini-pc-beside-the-nas": "una-mini-pc-al-lado-de-la-nas",
+  "one-mini-pc-several-servers": "una-mini-pc-varios-servidores",
+  "moving-home-assistant-without-forgetting":
+    "mudar-home-assistant-sin-olvidos",
+  "plex-moved-media-stayed-put": "plex-se-mudo-los-medios-se-quedaron",
+  "moving-cameras-without-repairing-homekit":
+    "mudar-camaras-sin-reconfigurar-homekit",
+  "where-do-you-put-a-decade-of-photos": "donde-guardas-diez-anos-de-fotos",
+  "when-the-power-goes-out": "cuando-se-corta-la-luz",
 };
 
 export const postSlugsEsToEn: Record<string, string> = Object.fromEntries(
@@ -42,6 +51,8 @@ export const tagSlugsEnToEs: Record<string, string> = {
   javascript: "javascript",
   hardware: "hardware",
   astro: "astro",
+  music: "musica",
+  technology: "tecnologia",
 };
 
 export const tagSlugsEsToEn: Record<string, string> = {
