@@ -2,6 +2,7 @@ import { type CollectionEntry, getCollection } from "astro:content";
 import config from "@/config";
 import { getPostSlug } from "./getPostPaths";
 import { getSortedPosts } from "./getSortedPosts";
+import { describeProblems, pairPosts } from "./pairPosts";
 import { isPostInLocale } from "./postFilter";
 import { slugifyAll } from "./slugify";
 
@@ -35,85 +36,14 @@ const tagSlugsEsToEn: Record<string, string> = {
   "musica-antigua": "early-music",
 };
 
-/** Value of `translationOf` for a post that is meant to exist in one language. */
-const NO_TRANSLATION = "none";
-
 const slugOf = (post: CollectionEntry<"posts">) =>
   getPostSlug(post.id, post.filePath).replace(/^\//, "");
-
-/**
- * Pairs posts through the `translationOf` field of the Spanish ones, and
- * lists every post that would be published without its other language.
- */
-function pairPosts(posts: CollectionEntry<"posts">[]) {
-  const enPosts = posts.filter(post => isPostInLocale(post, "en"));
-  const enBySlug = new Map(enPosts.map(post => [slugOf(post), post]));
-  const enToEs = new Map<string, string>();
-  const esToEn = new Map<string, string>();
-  const publishedEs = new Set<string>();
-  const problems: string[] = [];
-
-  for (const post of posts.filter(post => isPostInLocale(post, "es"))) {
-    const { translationOf, draft } = post.data;
-    const where = post.filePath ?? post.id;
-
-    if (translationOf === NO_TRANSLATION) continue;
-    if (!translationOf) {
-      if (!draft) {
-        problems.push(
-          `${where}: add "translationOf" with the slug of the English post, or "${NO_TRANSLATION}" if it is only in Spanish.`
-        );
-      }
-      continue;
-    }
-
-    const enPost = enBySlug.get(translationOf);
-    if (!enPost) {
-      problems.push(
-        `${where}: "translationOf" is "${translationOf}", but no English post has that slug.`
-      );
-      continue;
-    }
-    if (enToEs.has(translationOf)) {
-      problems.push(
-        `${where}: "${translationOf}" already has a Spanish version, "${enToEs.get(translationOf)}".`
-      );
-      continue;
-    }
-
-    enToEs.set(translationOf, slugOf(post));
-    esToEn.set(slugOf(post), translationOf);
-    if (!draft) {
-      publishedEs.add(translationOf);
-      if (enPost.data.draft) {
-        problems.push(
-          `${where}: published, but its English version is still a draft.`
-        );
-      }
-    }
-  }
-
-  for (const post of enPosts) {
-    const slug = slugOf(post);
-    if (post.data.draft || post.data.translationOf === NO_TRANSLATION) continue;
-    if (publishedEs.has(slug)) continue;
-    problems.push(
-      enToEs.has(slug)
-        ? `${post.filePath}: published, but its Spanish version is still a draft.`
-        : `${post.filePath}: no Spanish version. Add one, or set "translationOf: ${NO_TRANSLATION}" if it is only in English.`
-    );
-  }
-
-  return { enToEs, esToEn, problems };
-}
 
 let lastWarning = "";
 
 /** Stops a build; in dev it only warns, so half-written posts can be previewed. */
 function reportProblems(problems: string[]) {
-  const message = problems.length
-    ? `Posts missing a language:\n${problems.map(p => `- ${p}`).join("\n")}`
-    : "";
+  const message = problems.length ? describeProblems(problems) : "";
   if (message && !import.meta.env.DEV) throw new Error(message);
   // eslint-disable-next-line no-console
   if (message && message !== lastWarning) console.warn(message);
@@ -122,7 +52,15 @@ function reportProblems(problems: string[]) {
 
 async function loadSite() {
   const posts = await getCollection("posts");
-  const { problems, ...pairs } = pairPosts(posts);
+  const { problems, ...pairs } = pairPosts(
+    posts.map(post => ({
+      file: post.filePath ?? post.id,
+      slug: slugOf(post),
+      locale: isPostInLocale(post, "es") ? "es" : "en",
+      draft: post.data.draft,
+      translationOf: post.data.translationOf,
+    }))
+  );
   reportProblems(problems);
   return {
     ...pairs,
