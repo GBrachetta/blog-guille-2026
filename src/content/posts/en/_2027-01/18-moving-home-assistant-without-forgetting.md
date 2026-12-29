@@ -12,7 +12,7 @@ tags:
 ogImage: ../../../../assets/images/2027-01/18.png
 ---
 
-![Moving Home Assistant Without Making the House Forget](@/assets/images/2027-01/18.png)
+![Wordless assembly instructions: the little house moves from the old box to a drive and then to the new one, with one screw left over](@/assets/images/2027-01/18.png)
 
 I have already written about what Home Assistant does in my house. This is about the less glamorous question of moving it from one computer to another without teaching the house everything again.
 
