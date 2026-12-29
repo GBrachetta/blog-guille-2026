@@ -66,7 +66,7 @@ The true madness of this setup is that it creates an endless recursive loop.
 
 If you have a watchdog script that restarts the radio, what happens when the watchdog script fails? If you have an automation that sends you a notification when a backup corrupts, how do you know the notification service itself is still connected?
 
-You catch yourself considering a second watchdog to monitor the first watchdog. You start thinking about canary pings, secondary notification channels, and redundant bridges for a house that only has two floors.
+You catch yourself considering a second watchdog to monitor the first watchdog. You start thinking about canary pings, secondary notification channels, and redundant bridges for a house that only has three floors.
 
 My partner walked into the kitchen the other evening while I was staring intently at a terminal on my laptop, adjusting a cron job that checks if a sensor script had timed out.
 

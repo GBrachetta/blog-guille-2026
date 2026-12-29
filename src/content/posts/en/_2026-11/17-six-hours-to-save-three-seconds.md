@@ -24,7 +24,7 @@ Walking over to the wall switch takes about three seconds. It works every time. 
 
 ## Starting with a presence sensor
 
-My first try was an Aqara FP2 millimeter-wave sensor. In the app, you split the room into zones—a "Bed" zone, a "Transit" zone around the bed, a "Closet" zone—and let the radar track who is where.
+My first try was an Aqara FP2 millimeter-wave sensor. In the app, you split the room into zones (a "Bed" zone, a "Transit" zone around the bed, a "Closet" zone) and let the radar track who is where.
 
 On paper, that should have done the trick. In practice, radar struggles to tell a sleeping person under a blanket apart from a pile of pillows. Some afternoons it still thought we were in bed at two o'clock; other nights we'd pull the covers up and vanish from the map completely.
 
@@ -32,7 +32,7 @@ To make the rule actually behave, Home Assistant needed solid proof of whether e
 
 ## Learning to solder for a light bulb
 
-That's how a basic lighting rule turned into a hardware build. I ordered an ESP32, wire, flux, heat-shrink tubing, and two small cell pressure sensors—one for my side of the bed and one for Nina's—and sat down to learn how to solder.
+That's how a basic lighting rule turned into a hardware build. I ordered an ESP32, wire, flux, heat-shrink tubing, and two small cell pressure sensors (one for my side of the bed and one for Nina's) and sat down to learn how to solder.
 
 Once the wiring worked and I had ESPHome YAML running, I learned that placing pressure sensors under a mattress is mostly trial and error. Shift a sensor a few centimeters and it stops seeing you the moment you roll onto your side. Put it in the wrong spot on the slats and the mattress weight alone holds it triggered, convincing Home Assistant you've been lying there all day.
 
@@ -48,7 +48,7 @@ What began as _"turn on the light when someone walks in"_ has grown into an auto
 - When both sides of the bed and the FP2 Bed zone have stayed clear for two minutes, stepping into the Transit zone brings up both bed lights at 100% along with both bedside lamps.
 - When one of us is in bed and the other walks in, the sleeping side stays off and the other side comes up at 10%.
 - When both of us are in bed, nothing comes on.
-- Five `input_boolean` helpers—plus a second automation checking whether a change came from a user or from Home Assistant—keep manual light tweaks from getting overwritten by presence logic until the room empties out.
+- Five `input_boolean` helpers (plus a second automation checking whether a change came from a user or from Home Assistant) keep manual light tweaks from getting overwritten by presence logic until the room empties out.
 - When leaving the Closet zone, it fires `turn_off` at the three IKEA bulbs, waits two seconds, and sends it again to whichever bulb decided to ignore the first pass.
 
 ## Blinded by my own foot at 3 a.m.
@@ -63,10 +63,10 @@ As far as Home Assistant could tell, the bed was empty and someone had just walk
 
 When an over-engineered setup fails at 3 a.m., the obvious move is to throw more hardware at it.
 
-Those small cell sensors only worked if you stayed put where you lay down—fine for a statue, less helpful if you actually move at night. Out came the soldering iron for round two. I ordered two 30 cm strip sensors and wired them to the same ESP32 alongside the first pair, bringing the bed up to four sensors under the mattress and turning the underside of our bed into something that looks suspiciously like a bench experiment.
+Those small cell sensors only worked if you stayed put where you lay down (fine for a statue, less helpful if you actually move at night). Out came the soldering iron for round two. I ordered two 30 cm strip sensors and wired them to the same ESP32 alongside the first pair, bringing the bed up to four sensors under the mattress and turning the underside of our bed into something that looks suspiciously like a bench experiment.
 
 With the wider 30 cm strips, another round of mattress-lifting to dial in placement, and a two-minute hold in Home Assistant before a side counts as empty, I can move my feet at night without triggering a sunrise.
 
 Best of all, it actually works the way I pictured at the start. If one of us is already asleep and the other comes in later, only the open side comes up dimly, with no switch-hunting and nobody woken up.
 
-Doing the math, it took learning to solder, building four bed sensors, and nearly 400 lines of YAML to save three seconds at a wall switch. At three seconds a day, I'll break even right around 2048—assuming no solder joints give up before then. And looking around the rest of the house, I already have a few more ideas.
+Doing the math, it took learning to solder, building four bed sensors, and nearly 400 lines of YAML to save three seconds at a wall switch. At three seconds a day, I'll break even right around 2048, assuming no solder joints give up before then. And looking around the rest of the house, I already have a few more ideas.

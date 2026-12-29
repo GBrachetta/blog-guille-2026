@@ -28,7 +28,7 @@ When you open a historical treatise, you are not reading an objective textbook. 
 
 ## The art of passive-aggressive pedagogy
 
-Take François Couperin. In 1716, he published _L'art de toucher le clavecin_ (The Art of Playing the Harpsichord). Couperin was the royal organist to the Sun King, a man of peerless taste and supreme elegance. His tone on the page is silk, but the silk is wrapped around an iron knuckles.
+Take François Couperin. In 1716, he published _L'art de toucher le clavecin_ (The Art of Playing the Harpsichord). Couperin was the royal organist to the Sun King, a man of peerless taste and supreme elegance. His tone on the page is silk, but the silk is wrapped around iron knuckles.
 
 Couperin was obsessed with precision. He could not stand the way foreigners (by which he largely meant Italians) played French music without understanding the unwritten conventions of French style. In France, notes written as equal eighth notes were often played with unequal lilting swing (_notes inégales_).
 
