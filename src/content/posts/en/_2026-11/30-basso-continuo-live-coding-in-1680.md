@@ -27,7 +27,7 @@ Once I started writing code for the web, the parallel struck me immediately: fig
 
 In a modern piano piece, everything is on the page. (Of course, if you _only_ play what is written without phrasing, you sound like a mechanical player piano from 1905, but at least nobody can accuse you of picking the wrong notes.)
 
-Figured bass does not tell you what to play. It only defines the contract.
+Figured bass defines the contract. What you play is your problem.
 
 The bass note provides the foundation, and the little numbers describe the intervals that must sit on top of it. A `6` means you play a sixth above the bass instead of the usual fifth. A sharp means the third is major. If there is no number at all, you play a standard root-position chord and try not to look terrified.
 
@@ -72,4 +72,4 @@ In Baroque form, repetition is everywhere. Arias repeat their first section, dan
 
 And of course, room acoustics play their part. A dry salon needs more chords to keep the sound alive; a booming cathedral with four seconds of echo demands that you play half as many notes so the music does not turn into soup.
 
-Three hundred years later, sitting at the harpsichord with nothing but a bass line and some numbers still feels like the ultimate antidote to a rigid world. You are not dusting off a museum artifact; you are keeping a living conversation going.
+Three hundred years later, sitting at the harpsichord with nothing but a bass line and some numbers still feels like the ultimate antidote to a rigid world. It is like joining a conversation that started long before you sat down.

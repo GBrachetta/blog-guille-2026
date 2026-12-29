@@ -17,9 +17,9 @@ ogImage: ../../../../assets/images/2026-11/22.png
 
 Ask a harpsichordist why they spend twenty minutes tuning before a concert and people usually blame the weather.
 
-Wood and wire do shift when the room humidity changes (a harpsichord will drift out of tune if someone gives it a dirty look). Yet the real trouble isn't the wood. It's much more embarrassing than that: **it is mathematically impossible to get a keyboard perfectly in tune.**
+Wood and wire do shift when the room humidity changes (a harpsichord will drift out of tune if someone gives it a dirty look). But the wood is innocent. The real trouble is far more embarrassing: **it is mathematically impossible to get a keyboard perfectly in tune.**
 
-This isn't a flaw in the build. It's a stubborn quirk of physics that musicians spent five centuries arguing over.
+Blame physics. Musicians spent five centuries arguing over what to do about it.
 
 ## The mathematics refuse to close
 
@@ -47,7 +47,7 @@ In the seventeenth and eighteenth centuries, players saw right through it. Why f
 
 Baroque musicians leaned into the friction instead. With unequal temperaments (meantone, Vallotti, Werckmeister, Kirnberger), the compromises are spread unevenly on purpose.
 
-Here is where it gets interesting: **the "out-of-tuneness" isn't a side effect; it's the color.**
+Here is where it gets interesting: **being out of tune is where the color comes from.**
 
 Under equal temperament, keys only differ by overall pitch. A C major chord, an E major chord, and an A-flat major chord share the same interval proportions, just shifted up or down, like painting a whole gallery with tinted versions of the same primer.
 
@@ -58,12 +58,12 @@ In a historical temperament, each key carries its own grain, resonance, and _Aff
 - Keys with heavier flats or sharps, such as **C minor or F minor**, narrow and widen intervals where beats speed up and create real tension in the air.
 - Farther keys like **B major or F-sharp major** turn edgy, restless, and dramatic.
 
-When Bach, Couperin, or Purcell picked F minor, they weren't just choosing a key signature on paper. They were reaching for a specific mood, knowing those rougher intervals would hit the listener differently.
+When Bach, Couperin, or Purcell picked F minor, they were reaching for a specific mood, knowing those rougher intervals would hit the listener differently.
 
 ## The living sound
 
 Once historical temperaments get into your ears, equal temperament can feel like walking through an airport terminal: neat, predictable, and short on character.
 
-When you watch a harpsichordist leaning over the soundboard with a tuning hammer, they aren't chasing some sterile, machine-like perfection. They're shaping how the instrument breathes, giving the music its shadows, warmth, and edge.
+A harpsichordist leaning over the soundboard with a tuning hammer is deciding how the instrument will breathe, giving the music its shadows, warmth, and edge.
 
 Perfection would only make it dull.

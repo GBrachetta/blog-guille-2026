@@ -17,7 +17,7 @@ ogImage: ../../../../assets/images/2026-12/29.png
 
 Whenever people find out that I am both a harpsichordist (and conductor) and a web developer, there is always a brief pause while they try to make the two things fit in the same sentence.
 
-On the surface, it does look a bit schizophrenic. In one half of my life, I am surrounded by wood, quills, 18th-century treatises, and arguments about how fast a French overture should go in 1720. In the other half, I am looking at TypeScript errors, React components, Django migrations, and database queries.
+On the surface, it does look a bit odd. In one half of my life, I am surrounded by wood, quills, 18th-century treatises, and arguments about how fast a French overture should go in 1720. In the other half, I am looking at TypeScript errors, React components, Django migrations, and database queries.
 
 People usually assume that music is the emotional, romantic side and programming is the cold, logical side. In my experience, it is almost the exact opposite.
 

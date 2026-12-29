@@ -26,7 +26,7 @@ So the obsession moved to the next layer: turning every room into a quiet little
 
 Look closely at the corners, doorframes, and shelves around the house and you'll spot small battery-powered multi-sensors tracking temperature, humidity, and light in lux, alongside magnetic contact sensors keeping quiet tabs on exterior doors and windows.
 
-The real game changer, however, was throwing away conventional motion sensors.
+The best thing I did, however, was throw away the conventional motion sensors.
 
 Anyone who has lived with basic PIR detectors knows the freeze trap. You sit down on the sofa with a book, stay still for a few minutes while concentrating, and suddenly the room drops into pitch darkness.
 
@@ -44,9 +44,9 @@ Take laundry.
 
 Everyone knows the cycle: you load towels or sheets, hit start feeling organized, get pulled into practicing or writing code, and four hours later remember the drum.
 
-You open the utility room door and get hit by that unmistakable sour smell of damp fabric sitting in a closed metal tub. Now you get to wash the whole load again and question your grip on basic adulting.
+You open the utility room door and get hit by that unmistakable sour smell of damp fabric sitting in a closed metal tub. Now you get to wash the whole load again and question your grip on adult life.
 
-Both our washer and dryer feed straight into Home Assistant. This isn't about showroom gimmicks. It's about knowing what's actually happening in the utility room.
+Both our washer and dryer feed straight into Home Assistant. I have no use for showroom gimmicks. I want to know what's actually happening in the utility room.
 
 I can start or adjust cycles remotely, watch which phase the machine is in, and get a heads-up when detergent or soap is running low so nobody launches a full cycle with half a spoonful left.
 
