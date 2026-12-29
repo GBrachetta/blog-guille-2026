@@ -15,7 +15,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/29.png
 ---
 
-![Grabado de dos hombres con peluca discutiendo sobre un tratado abierto: uno señala la página con el dedo, furioso, y el otro se agarra la frente](@/assets/images/2026-11/29.png)
+![Cartel de boxeo antiguo titulado "Rumble in the Pit" (batahola en el foso): Mattheson contra Händel, de perfil, enfrentados y con pelucas de rulos, Hamburgo, 1704. También pelean Quantz contra C. P. E. Bach, Couperin contra todos los extranjeros y Raguenet contra Lecerf](@/assets/images/2026-11/29.png)
 
 El público moderno tiene la desafortunada costumbre de tratar a la música antigua como si fuera una merienda diplomática en un palacio austríaco.
 
