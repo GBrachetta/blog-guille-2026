@@ -1,7 +1,7 @@
 ---
 author: Guillermo Brachetta
 title: "Cuando se corta la luz, los servidores necesitan un plan"
-description: "Un servidor UPS en Synology, NUT en Proxmox, apagado ordenado de invitados y reinicio automático forman mi plan ante un corte."
+description: "Un UPS, un NAS que avisa, un Proxmox que se apaga con calma y una mini PC que vuelve sola. En teoría."
 slug: cuando-se-corta-la-luz
 translationOf: when-the-power-goes-out
 pubDatetime: 2027-02-15T10:00:00+01:00
@@ -15,20 +15,20 @@ ogImage: ../../../../assets/images/2027-02/15.png
 
 ![Tablero de partidas de una estación alemana en pleno corte de luz: Plex, Immich y los demás servicios salen en orden, y el NAS es el último tren](@/assets/images/2027-02/15.png)
 
-Un corte de luz es un momento bastante incómodo para descubrir que la computadora que maneja la domótica, las cámaras, el servidor de medios y el archivo de documentos no tiene un plan de apagado.
+El peor momento para descubrir que no tenés un plan para los cortes de luz es durante un corte de luz. Sobre todo si de una sola computadora dependen la domótica, las cámaras, las películas y los documentos.
 
-El UPS se conecta por USB al Synology. El NAS ya sabe cuándo la batería está por agotarse, así que activé su servidor de Network UPS Tools y configuré Proxmox como cliente. Proxmox consulta al NAS por la red local. Si el UPS informa batería baja, el anfitrión debería detener ordenadamente a los invitados y después apagarse.
+El mío empieza en el UPS, la batería que mantiene todo prendido un rato más. Está conectado por USB al Synology, que ya sabe cuándo la batería está por agotarse. Así que activé en el NAS el servidor de Network UPS Tools (NUT, para los amigos) y puse a Proxmox a escucharlo por la red. Si el NAS avisa que queda poca batería, Proxmox debería apagar con calma las máquinas virtuales y los contenedores, y después apagarse él.
 
-Cuando vuelve la electricidad, el BIOS de la mini PC está configurado para encenderse al restablecerse la corriente. La idea es sencilla: el UPS da tiempo para apagar todo en orden; el BIOS vuelve a encender el equipo cuando el suministro se estabiliza. El NAS es el dispositivo que informa el estado del UPS mientras los invitados se apagan.
+Para la vuelta, configuré el BIOS de la mini PC para que se encienda sola cuando regresa la corriente. O sea que el UPS da tiempo para irse con dignidad y el BIOS se ocupa de volver.
 
-## El orden de apagado importa
+## El último apaga la luz
 
-Los servicios no están todos aislados. Plex e Immich usan archivos guardados en el NAS. Home Assistant controla la casa. Docker contiene varias aplicaciones más. El apagado tiene que detener a los invitados antes de apagar el almacenamiento del que dependen. Al volver, conviene que el NAS esté disponible antes de que arranquen los servicios que usan sus carpetas.
+El orden importa, porque los servicios dependen unos de otros. Plex e Immich usan archivos que están en el NAS. Home Assistant maneja la casa. En Docker hay unas cuantas aplicaciones más. Primero se tienen que ir todos ellos y recién después el NAS, que es el que tiene los archivos. A la vuelta es al revés: conviene que el NAS ya esté despierto cuando los demás empiecen a pedirle cosas.
 
-Las copias nocturnas de Proxmox también se guardan en el Synology. Son una capa útil para recuperarse, pero no reemplazan las copias propias de cada aplicación ni una prueba de restauración. Que un trabajo de backup termine bien todavía no demuestra que pueda restaurar un servicio funcionando.
+Las copias que hace Proxmox todas las noches también van al Synology. Ayudan, pero no reemplazan las copias de cada aplicación, ni la prueba de restaurar una. Que el backup diga que terminó bien no quiere decir que sirva. Eso lo sabés el día que lo restaurás.
 
-## Configurado no significa probado
+## Ahora viene la confesión
 
-Dejé configurados el cliente NUT, el comportamiento de apagado y el encendido automático. Al momento de escribir esto, todavía tengo pendientes una prueba controlada de apagado y una prueba de restauración. Hasta hacerlas puedo describir el plan, pero no afirmar que lo vi sobrevivir a un corte simulado.
+Está todo configurado: NUT, el apagado y el encendido automático. Lo que no hice todavía, al momento de escribir esto, es probarlo. Me faltan un corte simulado y una restauración de verdad. Así que puedo contarles el plan, pero no jurarles que funciona.
 
-Quizás no sea el final más emocionante para una serie de homelab, pero sí el más útil. La confiabilidad no se mide por la cantidad de servicios corriendo en una computadora diminuta. Se trata de saber qué depende de qué, tener una forma de recuperarse y ser honesto sobre qué partes se probaron de verdad.
+No es el final más épico para una serie sobre servidores hogareños, pero es el más honesto. Tener muchos servicios corriendo en una caja diminuta queda muy lindo para contarlo. Lo que importa es saber qué depende de qué, tener cómo volver si algo se rompe y no andar diciendo que algo funciona cuando todavía no lo probaste.
