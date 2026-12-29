@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2027-01/11.png
 ---
 
-![Una mini PC, varios servidores diminutos](@/assets/images/2027-01/11.png)
+![Plano de arquitecto de una mini PC como si fuera un departamento, con un ambiente para Home Assistant, otro para Scrypted, otro para Plex y otro para Docker, unidos por un pasillo que es Proxmox](@/assets/images/2027-01/11.png)
 
 Cuando llegó la mini PC, la primera tentación fue instalar todo directamente ahí. Habría funcionado unos cinco minutos, hasta que apareciera la pregunta clásica del homelab: ¿qué acabo de romper?
 
