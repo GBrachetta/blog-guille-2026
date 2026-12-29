@@ -28,7 +28,7 @@ No quería WordPress. Construí un montón de sitios complejos en mi vida, y lo 
 
 Tampoco quería publicar en plataformas como Medium o Substack. Detesto leer artículos a través de una neblina de banners flotantes, pop-ups rogando por una dirección de mail y muros de pago que te piden iniciar sesión antes de que puedas terminar una frase. Si voy a escribir algo, quiero ser dueño del texto, alojarlo en mi propio dominio y no someter a los lectores a una carrera de obstáculos.
 
-Y finalmente, no quería un framework pesado de JavaScript. Armar un blog personal de texto con Next.js o React es como alquilar una grúa de construcción para colgar un portaretrato: impresionante de ver, pero absurdamente innecesario para renderizar párrafos de texto.
+Y finalmente, no quería un framework pesado de JavaScript. Armar un blog personal de texto con Next.js o React es como alquilar una grúa de construcción para colgar un portarretrato: impresionante de ver, pero absurdamente innecesario para renderizar párrafos de texto.
 
 ## Texto plano y Astro
 
@@ -48,7 +48,7 @@ Esto suena muy disciplinado hasta que estás viajando en tren, mirás el teléfo
 
 Por eso sumé [Pages CMS](https://pagescms.org/). No requiere ninguna configuración de base de datos: simplemente ponés un pequeño archivo `.pages.yml` en tu repositorio y te da un editor visual limpio y sin distracciones directo en el navegador.
 
-Cuando hacés clic en guardar, Pages CMS se conecta a GitHub y comitea el cambio por vos tras bambalinas. Si estoy en el escritorio programando, edito los archivos `.md` crudos en mi editor. Si estoy con el iPad o lejos de la máquina, abro el editor del navegador. Ambos flujos tocan exactamente el mismo repositorio de Git.
+Cuando hacés clic en guardar, Pages CMS se conecta a GitHub y commitea el cambio por vos tras bambalinas. Si estoy en el escritorio programando, edito los archivos `.md` crudos en mi editor. Si estoy con el iPad o lejos de la máquina, abro el editor del navegador. Ambos flujos tocan exactamente el mismo repositorio de Git.
 
 ## Comentarios sin vigilancia: El desvío por Giscus
 

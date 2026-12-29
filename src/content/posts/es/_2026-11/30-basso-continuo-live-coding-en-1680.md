@@ -20,7 +20,7 @@ Si alguna vez mirás por encima del hombro de un clavecinista durante un concier
 
 En el atril hay una hoja de música, pero el compositor se tomó la molestia de escribir una única línea para la mano izquierda. Por debajo de las notas asoman algunos números diminutos y enigmáticos (un `6`, un `4/2`, un `7`, un sostenido solitario), y para la mano derecha, absolutamente nada. Papel en blanco.
 
-Esto es el _basso continuo_ (o bajo cifrado) y, durante unos dos siglos, fue los cimientos de prácticamente toda la música europea. El compositor te daba la línea de bajo, te decía qué intervalos iban por encima y dejaba el resto librado a tu conciencia. Tenías que inventar la armonía, la disposición de las voces, el ritmo y la textura en vivo sobre el escenario, frente a una sala de cuatrocientas personas que fueron a escuchar a Bach, no a presenciar tu ataque de pánico.
+Esto es el _basso continuo_ (o bajo cifrado) y, durante unos dos siglos, fue la base de prácticamente toda la música europea. El compositor te daba la línea de bajo, te decía qué intervalos iban por encima y dejaba el resto librado a tu conciencia. Tenías que inventar la armonía, la disposición de las voces, el ritmo y la textura en vivo sobre el escenario, frente a una sala de cuatrocientas personas que fueron a escuchar a Bach, no a presenciar tu ataque de pánico.
 
 ## Una API de 1680
 

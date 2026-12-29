@@ -19,7 +19,7 @@ ogImage: ../../../../assets/images/2026-11/18.png
 
 Si querés saber el momento exacto en el que colapsó mi dignidad como adulto funcional, te puedo dar la fecha con precisión.
 
-Fue un martes a la tarde en noviembre, a eso de las tres y diecisiete. Crucé la puerta de entrada cargando cuatro bolsas a punto de reventar del supermercado, cerré la puerta de una patada con el talón y vi cómo las luces de la cocina se encendían exactamente al cuarenta por ciento de calidez. Sin tocar interruptores. Sin manos. Y sin tener que gritarle a un estúpido aparato de plástico arriba de la mesada.
+Fue un martes a la tarde en noviembre, a eso de las tres y diecisiete. Crucé la puerta de entrada cargando cuatro bolsas a punto de reventar del supermercado, cerré la puerta de una patada con el talón y vi cómo las luces de la cocina se encendían solas, cálidas y exactamente al cuarenta por ciento. Sin tocar interruptores. Sin manos. Y sin tener que gritarle a un estúpido aparato de plástico arriba de la mesada.
 
 Me quedé parado en el pasillo, solté las bolsas y me cayó la ficha: estoy arruinado. Me volví una persona totalmente malcriada. Hace seis meses que no aprieto una llave de luz en la pared, y si alguien me pide que lo haga ahora, lo siento como un insulto personal inaceptable.
 
