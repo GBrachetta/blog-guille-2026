@@ -64,7 +64,7 @@ Baroque music is rhetoric. It is designed to persuade, move, and declaim like a 
 
 ### 2. Composition and performance were the same art
 
-In 1680, the modern division of labour did not exist. There was no concept of a "pure performer" who only reproduces somebody else's finished blueprint. If you sat at a keyboard and could not realize a bass line with elegance, you were not considered an artist, you were just a typist. The composer expected you to be a musical partner, completing the composition with him on that specific afternoon.
+In 1680, the modern division of labour did not exist. There was no concept of a "pure performer" who only reproduces somebody else's finished blueprint. If you sat at a keyboard and could not realize a bass line with elegance, you were considered a typist. The composer expected you to be a musical partner, completing the composition with him on that specific afternoon.
 
 ### 3. The horror of playing the same chord twice
 

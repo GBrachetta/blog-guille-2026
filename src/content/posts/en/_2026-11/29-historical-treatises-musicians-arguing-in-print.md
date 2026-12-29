@@ -22,7 +22,7 @@ We sit in quiet concert halls, listen to a Bach suite or a Rameau overture, and 
 
 Anyone who has spent twenty minutes reading the actual performance treatises left behind by these gentlemen knows that this picture is pure fantasy.
 
-The eighteenth-century musical world was not a polite garden. It was a pit of vipers. Behind the velvet waistcoats and Latin prefaces lay an intellectual battlefield where composers and performers savaged each other in print, traded devastating personal insults, and fought bitter stylistic civil wars over everything from fingerings to trills.
+The eighteenth-century musical world was a pit of vipers in very good wigs. Behind the velvet waistcoats and Latin prefaces lay an intellectual battlefield where composers and performers savaged each other in print, traded devastating personal insults, and fought bitter stylistic civil wars over everything from fingerings to trills.
 
 When you open a historical treatise, you expect an objective textbook and you get a manifesto written by someone who was furious at his colleagues.
 
@@ -52,7 +52,7 @@ Quantz, writing with the authoritarian confidence of someone who had the King’
 
 Emanuel Bach took a look at this orderly universe and published his own book, practically vibrating with indignation.
 
-Emanuel was the champion of the _Empfindsamer Stil_ (the sensitive, expressive style). To him, a musician who played with clockwork precision was not an artist; he was an automated puppet. In one of the most famous passages in the entire literature, Bach launched an assault on mechanical playing:
+Emanuel was the champion of the _Empfindsamer Stil_ (the sensitive, expressive style). To him, a musician who played with clockwork precision was no more than an automated puppet. In one of the most famous passages in the entire literature, Bach launched an assault on mechanical playing:
 
 > _"A musician cannot move others unless he be moved himself. He must necessarily feel all of the affects that he hopes to arouse in his listeners."_
 
@@ -62,7 +62,7 @@ Bach then turned his pen toward the singers and soloists (very likely including 
 
 Underneath the personal rivalries was an ideological chasm: the Italian style versus the French style.
 
-This was not a polite disagreement over aesthetics. It was a cultural war that consumed pamphlets, public debates, and occasionally led to street brawls in Paris (most famously during the _Querelle des Bouffons_).
+What began as a disagreement over aesthetics became a cultural war that consumed pamphlets, public debates, and occasionally led to street brawls in Paris (most famously during the _Querelle des Bouffons_).
 
 The French viewed Italian music as noisy, superficial acrobatics. Italian violinists like Vivaldi and Locatelli were traveling Europe playing frantic runs, leaping across octaves, and treating the violin like a carnival instrument. To the French ear, this was vulgar display. True art was found in harmonic restraint, vocal clarity, and emotional subtlety.
 
@@ -78,7 +78,7 @@ In 1704, during a performance of his own opera _Cleopatra_, Mattheson (who had j
 
 After the curtain fell, the two young composers marched out into the public square outside the theater and drew literal swords. They fought a duel that ended only when Mattheson’s blade shattered against a large metal coat button on Handel’s chest.
 
-They made peace a few days later, but the episode illustrates the temper of the era. These were not timid scholars nibbling pastries. They were proud, fiercely opinionated practitioners who believed that an incorrect tempo or an unearned ornament was an insult to God and man.
+They made peace a few days later, but the episode illustrates the temper of the era. Nobody here was nibbling pastries. These were proud, fiercely opinionated practitioners who believed that an incorrect tempo or an unearned ornament was an insult to God and man.
 
 ## Playing the feud
 
@@ -88,6 +88,6 @@ We debate whether a trill should begin on the upper note or the main note as tho
 
 In doing so, we miss the entire spirit of the literature.
 
-Couperin, Quantz, C.P.E. Bach, and Mattheson were not compiling museum rules. They were defending their territory, insulting their competitors, protecting their livelihoods, and making impassioned pleas for what they believed was good taste.
+Couperin, Quantz, C.P.E. Bach, and Mattheson were busy defending their territory, insulting their competitors, protecting their livelihoods, and making impassioned pleas for what they believed was good taste.
 
 The treatises are dispatches from the front lines of an artistic revolution. The least we can do, when we put our hands on the keys, is play with the same fire that drove them to write them in the first place.
