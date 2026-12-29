@@ -4,17 +4,17 @@ title: "Del clave a la terminal: vivir en dos siglos a la vez"
 description: "Qué pasa cuando te pasás media vida dirigiendo música del siglo XVIII y la otra media peleándote con React y Django."
 slug: del-clave-a-la-terminal
 translationOf: from-the-harpsichord-to-the-terminal
-pubDatetime: 2026-12-30T10:00:00+01:00
+pubDatetime: 2026-12-29T18:47:00+01:00
 featured: false
 draft: false
 tags:
   - música antigua
   - clave
   - software
-ogImage: ../../../../assets/images/2026-12/30.png
+ogImage: ../../../../assets/images/2026-12/29.png
 ---
 
-![Un clave visto desde arriba, con las cuerdas convertidas en líneas de código](@/assets/images/2026-12/30.png)
+![Un clave visto desde arriba, con las cuerdas convertidas en líneas de código](@/assets/images/2026-12/29.png)
 
 Cada vez que alguien se entera de que soy clavecinista, director y además desarrollador web, se produce un silencio breve. Es muy educado, pero se nota que están tratando de meter las tres cosas en la misma persona.
 
