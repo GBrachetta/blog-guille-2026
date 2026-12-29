@@ -3,16 +3,16 @@ author: Guillermo Brachetta
 title: "The NAS Didn't Need Replacing. It Needed a Colleague"
 description: "Why I put a GEEKOM mini PC next to my Synology NAS, and what each of them does all day."
 slug: a-mini-pc-beside-the-nas
-pubDatetime: 2027-01-04T10:00:00+01:00
+pubDatetime: 2027-01-06T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "technology"
   - "homelab"
-ogImage: ../../../../assets/images/2027-01/04.png
+ogImage: ../../../../assets/images/2027-01/06.png
 ---
 
-![A tugboat with a mini PC for a cabin uses a network cable to tow a cargo ship that carries a NAS and stacks of archive boxes](@/assets/images/2027-01/04.png)
+![A tugboat with a mini PC for a cabin uses a network cable to tow a cargo ship that carries a NAS and stacks of archive boxes](@/assets/images/2027-01/06.png)
 
 A NAS is very good at being a NAS. It stores files without making a fuss, hands them over when somebody asks, and carries on working while you forget it exists. The trouble starts when you ask that same little two-disk box to be a film server, a camera server and the brain of the house as well and, while it is at it, to run any application that crosses your mind on a Sunday afternoon.
 

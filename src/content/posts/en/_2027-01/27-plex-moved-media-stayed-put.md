@@ -3,16 +3,16 @@ author: Guillermo Brachetta
 title: "The Media Server Moved. The Media Stayed Put."
 description: "Plex moved from the NAS to its own Proxmox container while the media library stayed on network storage."
 slug: plex-moved-media-stayed-put
-pubDatetime: 2027-01-25T10:00:00+01:00
+pubDatetime: 2027-01-27T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "technology"
   - "homelab"
-ogImage: ../../../../assets/images/2027-01/25.png
+ogImage: ../../../../assets/images/2027-01/27.png
 ---
 
-![Italian film poster, "Via col NAS": the mini PC projects the film while the reels stay in the NAS](@/assets/images/2027-01/25.png)
+![Italian film poster, "Via col NAS": the mini PC projects the film while the reels stay in the NAS](@/assets/images/2027-01/27.png)
 
 When I moved Plex, I did not move the films. That would have turned a small server migration into a very long file-copying weekend, and the Synology was perfectly capable of continuing to store the library.
 

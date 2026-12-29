@@ -4,16 +4,16 @@ title: "El NAS no necesitaba reemplazo. Necesitaba una compañera"
 description: "Por qué puse una mini PC GEEKOM al lado de mi NAS Synology, y qué hace cada uno."
 slug: una-mini-pc-al-lado-del-nas
 translationOf: a-mini-pc-beside-the-nas
-pubDatetime: 2027-01-04T10:00:00+01:00
+pubDatetime: 2027-01-06T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "tecnología"
   - "homelab"
-ogImage: ../../../../assets/images/2027-01/04.png
+ogImage: ../../../../assets/images/2027-01/06.png
 ---
 
-![Un remolcador con una mini PC por cabina arrastra, con un cable de red, un carguero que lleva un NAS y pilas de cajas de archivo](@/assets/images/2027-01/04.png)
+![Un remolcador con una mini PC por cabina arrastra, con un cable de red, un carguero que lleva un NAS y pilas de cajas de archivo](@/assets/images/2027-01/06.png)
 
 Un NAS es muy bueno siendo un NAS. Guarda archivos sin hacer ruido, los entrega cuando alguien se los pide y sigue trabajando mientras vos te olvidás de que existe. El problema empieza cuando a esa misma cajita de dos discos le pedís que además sea servidor de películas, de cámaras y de domótica y, ya que está, que corra cualquier aplicación que se te cruce un domingo a la tarde.
 

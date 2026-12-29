@@ -3,16 +3,16 @@ author: Guillermo Brachetta
 title: "Moving the Cameras Without Re-pairing the House"
 description: "How I moved Scrypted into its own container, restored its configuration and gave it access to Intel graphics for video work."
 slug: moving-cameras-without-repairing-homekit
-pubDatetime: 2027-02-01T10:00:00+01:00
+pubDatetime: 2027-02-03T10:00:00+01:00
 featured: false
 draft: false
 tags:
   - "technology"
   - "homelab"
-ogImage: ../../../../assets/images/2027-02/01.png
+ogImage: ../../../../assets/images/2027-02/03.png
 ---
 
-![French police file, "Dossier H.264": Scrypted moved from the Synology to Proxmox, the cameras recognised it and HomeKit noticed nothing](@/assets/images/2027-02/01.png)
+![French police file, "Dossier H.264": Scrypted moved from the Synology to Proxmox, the cameras recognised it and HomeKit noticed nothing](@/assets/images/2027-02/03.png)
 
 Camera systems are not difficult because they contain many buttons. They are difficult because they are connected to many other things. Scrypted sits between cameras, HomeKit, discovery on the local network and the apps we use to look at the front door. Moving it means moving those relationships too.
 
