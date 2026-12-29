@@ -12,7 +12,7 @@ tags:
 ogImage: ../../../../assets/images/2027-01/04.png
 ---
 
-![The NAS Didn’t Need Replacing. It Needed a Colleague](@/assets/images/2027-01/04.png)
+![A tugboat with a mini PC for a cabin uses a network cable to tow a cargo ship that carries a NAS and stacks of archive boxes](@/assets/images/2027-01/04.png)
 
 A NAS is very good at being a NAS. It stores files quietly, answers when another device asks for them, and keeps doing its job while you forget it exists. That is a fine arrangement until you start asking the same two-bay box to be a file server, media server, camera system, smart-home host, and general-purpose application platform.
 
