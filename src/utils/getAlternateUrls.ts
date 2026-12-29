@@ -17,6 +17,8 @@ export const postSlugsEnToEs: Record<string, string> = {
     "tratados-historicos-musicos-discutiendo-por-escrito",
   "basso-continuo-live-coding-in-1680": "basso-continuo-live-coding-en-1680",
   "why-i-built-this-blog-with-astro": "por-que-construi-este-blog-con-astro",
+  "bach-and-the-limits-of-computation": "bach-y-los-limites-de-la-computacion",
+  "from-the-harpsichord-to-the-terminal": "del-clave-a-la-terminal",
 };
 
 export const postSlugsEsToEn: Record<string, string> = Object.fromEntries(
