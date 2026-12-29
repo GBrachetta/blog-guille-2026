@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2027-02/01.png
 ---
 
-![Mudar las cámaras sin volver a configurar HomeKit](@/assets/images/2027-02/01.png)
+![Expediente policial francés, "Dossier H.264": Scrypted se mudó del Synology a Proxmox, las cámaras lo reconocieron y HomeKit no notó nada](@/assets/images/2027-02/01.png)
 
 Los sistemas de cámaras no son difíciles porque tengan muchos botones. Son difíciles porque están conectados a muchas otras cosas. Scrypted hace de puente entre las cámaras, HomeKit, el descubrimiento en la red local y las aplicaciones con las que miramos la puerta. Al mudarlo, también hay que mudar esas relaciones.
 
