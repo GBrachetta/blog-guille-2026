@@ -3,17 +3,17 @@ author: Guillermo Brachetta
 title: "From the Harpsichord to the Terminal: Living in Two Centuries at Once"
 description: "What happens when you spend half your life conducting 18th-century music and the other half debugging React and Django."
 slug: from-the-harpsichord-to-the-terminal
-pubDatetime: 2026-12-30T10:00:00+01:00
+pubDatetime: 2026-12-29T18:47:00+01:00
 featured: false
 draft: false
 tags:
   - early music
   - harpsichord
   - software
-ogImage: ../../../../assets/images/2026-12/30.png
+ogImage: ../../../../assets/images/2026-12/29.png
 ---
 
-![A harpsichord seen from above, its strings turning into lines of code](@/assets/images/2026-12/30.png)
+![A harpsichord seen from above, its strings turning into lines of code](@/assets/images/2026-12/29.png)
 
 Whenever people find out that I am both a harpsichordist (and conductor) and a web developer, there is always a brief pause while they try to make the two things fit in the same sentence.
 
