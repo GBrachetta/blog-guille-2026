@@ -12,7 +12,7 @@ tags:
 ogImage: ../../../../assets/images/2027-02/01.png
 ---
 
-![Moving the Cameras Without Re-pairing the House](@/assets/images/2027-02/01.png)
+![French police file, "Dossier H.264": Scrypted moved from the Synology to Proxmox, the cameras recognised it and HomeKit noticed nothing](@/assets/images/2027-02/01.png)
 
 Camera systems are not difficult because they contain many buttons. They are difficult because they are connected to many other things. Scrypted sits between cameras, HomeKit, discovery on the local network and the apps we use to look at the front door. Moving it means moving those relationships too.
 
