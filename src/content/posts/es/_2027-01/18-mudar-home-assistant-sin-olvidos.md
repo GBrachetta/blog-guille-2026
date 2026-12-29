@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2027-01/18.png
 ---
 
-![Mudar Home Assistant sin que la casa se olvide de todo](@/assets/images/2027-01/18.png)
+![Instrucciones de armado sin palabras: la casita pasa del equipo viejo a un disco y de ahí al nuevo, y al final sobra un tornillo](@/assets/images/2027-01/18.png)
 
 Ya escribí sobre lo que hace Home Assistant en casa. Esta vez me interesa una pregunta menos vistosa: cómo mudarlo de una computadora a otra sin tener que enseñarle todo de nuevo.
 
