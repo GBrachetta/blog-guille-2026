@@ -14,7 +14,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/25.png
 ---
 
-![Image](@/assets/images/2026-11/25.png)
+![Una casa holandesa de ladrillo, hecha en papel recortado, montada sobre un submarino en una noche de lluvia. Sólo está encendida la ventana del altillo, donde alguien lee](@/assets/images/2026-11/25.png)
 
 A las veintitrés horas, una persona sensata se lava los dientes, apaga el velador y se duerme.
 

@@ -14,7 +14,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/20.jpeg
 ---
 
-![Website](@/assets/images/2026-11/20.jpeg)
+![Parodia de la web antigua de un violinista: negra y dorada, con un retrato atormentado contra una pared de ladrillos, un reproductor a todo volumen y un botón para bajar una biografía en PDF bloqueado](@/assets/images/2026-11/20.jpeg)
 
 Como músico y programador web, paso muchísimo tiempo mirando sitios de músicos clásicos. Diseñé el mío y también desarrollé sitios para colegas (como el clavecinista y clavicordista holandés [Menno van Delft](https://www.mennovandelft.com/)).
 

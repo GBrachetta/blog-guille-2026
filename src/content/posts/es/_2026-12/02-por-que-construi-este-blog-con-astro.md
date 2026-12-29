@@ -14,7 +14,7 @@ tags:
 ogImage: ../../../../assets/images/2026-12/02.png
 ---
 
-![Image](@/assets/images/2026-12/02.png)
+![Dibujo de línea de una grúa enorme que baja un solo clavito a una ventana de navegador vacía, mientras un hombre con casco supervisa](@/assets/images/2026-12/02.png)
 
 Cualquier programador que decide empezar un blog tiene que pasar primero por el mismo ritual exacto: pasarse tres semanas sobrediseñando el motor de publicación, ajustando los colores del tema de sintaxis a las dos de la mañana, retocando las tipografías por fracciones de milímetro y después, habiendo construido con éxito la plataforma de escritura definitiva, no escribir jamás ni un solo post.
 

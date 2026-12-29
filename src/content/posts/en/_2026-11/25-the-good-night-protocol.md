@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/25.png
 ---
 
-![Image](@/assets/images/2026-11/25.png)
+![A paper cut-out of a Dutch brick house on top of a submarine, on a rainy night. Only the attic window is lit, and someone is reading in it](@/assets/images/2026-11/25.png)
 
 At twenty-three hundred hours, a sensible person brushes their teeth, turns off the bedside lamp, and falls asleep.
 

@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/22.png
 ---
 
-![Image](@/assets/images/2026-11/22.png)
+![The circle of fifths drawn as a ring that does not quite close: there is a gap at C, marked with an exclamation mark](@/assets/images/2026-11/22.png)
 
 Ask a harpsichordist why they spend twenty minutes tuning before a concert and people usually blame the weather.
 
