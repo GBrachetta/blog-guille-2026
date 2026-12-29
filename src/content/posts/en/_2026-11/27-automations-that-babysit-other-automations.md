@@ -14,7 +14,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/27.png
 ---
 
-![Image](@/assets/images/2026-11/27.png)
+![A public toilet inspection sheet, but in Latin: each guard signs to say they checked the previous one, and the first checks the last. Beside it, an ordinary light switch labelled "Digito preme" (press with finger)](@/assets/images/2026-11/27.png)
 
 I bought one smart bulb. That was the mistake.
 

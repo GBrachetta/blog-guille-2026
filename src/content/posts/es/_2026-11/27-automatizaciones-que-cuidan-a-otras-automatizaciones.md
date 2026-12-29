@@ -15,7 +15,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/27.png
 ---
 
-![Image](@/assets/images/2026-11/27.png)
+![Planilla de control como las de los baños públicos, pero en latín: cada vigilante firma que revisó al anterior, y el primero revisa al último. Al lado, una tecla de luz común con la etiqueta "Digito preme" (apretar con el dedo)](@/assets/images/2026-11/27.png)
 
 Compré una lamparita inteligente. Ese fue el error.
 
