@@ -11,6 +11,8 @@
     "preview": "astro preview",
     "sync": "astro sync",
     "new-post": "node scripts/new-post.mjs",
+    "check-languages": "node scripts/check-languages.mjs",
+    "prepare": "git config core.hooksPath .githooks || true",
     "astro": "astro",
     "format:check": "prettier --check .",
     "format": "prettier --write .",

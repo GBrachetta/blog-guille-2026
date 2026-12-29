@@ -1,0 +1,3 @@
+#!/bin/sh
+# Enabled by the "prepare" script in package.json (npm install)
+node scripts/check-languages.mjs

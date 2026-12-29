@@ -20,7 +20,8 @@ For a post that is meant to exist in one language only, set
 
 ## What is checked
 
-`src/utils/getAlternateUrls.ts` reads all posts and reports:
+The rules live in `src/utils/pairPosts.ts`. The site build and the pre-commit
+hook both use them. They report:
 
 - a published Spanish post without `translationOf`
 - a `translationOf` that matches no English post
@@ -36,10 +37,18 @@ is allowed and is not reported.
 
 ## How a problem is noticed
 
-1. `npm run build` fails locally, if it is run before pushing.
-2. After a push to `master`, the CI workflow (`.github/workflows/ci.yml`) fails.
+1. `git commit` is refused. The hook in `.githooks/pre-commit` runs
+   `scripts/check-languages.mjs`, which reads the staged files. A translation
+   that exists but was not added with `git add` is therefore reported.
+2. `npm run build` fails locally.
+3. After a push to `master`, the CI workflow (`.github/workflows/ci.yml`) fails.
    GitHub emails the person who pushed, depending on their notification settings.
-3. The Netlify build fails too, and the site stays on the last good version.
+4. The Netlify build fails too, and the site stays on the last good version.
+
+The hook is switched on by `npm install`, through the `prepare` script, which sets
+`core.hooksPath` to `.githooks` for this repository. Run the check by hand with
+`npm run check-languages`. `git commit --no-verify` skips the hook, and so do
+posts created on GitHub or in Pages CMS. The later steps still cover those.
 
 ## Links on the site
 
