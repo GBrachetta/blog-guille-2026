@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "¿Dónde guardás diez años de fotos?"
 description: "Immich corre en la mini PC, su base queda en NVMe y los originales viven en almacenamiento de red. Después llegó la limpieza del archivo."
 slug: donde-guardas-diez-anos-de-fotos
+translationOf: where-do-you-put-a-decade-of-photos
 pubDatetime: 2027-02-08T10:00:00+01:00
 featured: false
 draft: false

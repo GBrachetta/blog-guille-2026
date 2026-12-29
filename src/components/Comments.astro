@@ -1,6 +1,6 @@
 ---
 import config from "@/config";
-import { postSlugsEsToEn } from "@/utils/getAlternateUrls";
+import { getCanonicalPostSlug } from "@/utils/getAlternateUrls";
 
 type Props = {
   title?: string;
@@ -17,7 +17,7 @@ const cleanSlug = currentPath
   .replace(/^\/posts\//, "")
   .replace(/\/$/, "");
 
-const canonicalSlug = postSlugsEsToEn[cleanSlug] ?? cleanSlug;
+const canonicalSlug = await getCanonicalPostSlug(cleanSlug);
 const canonicalPath = `/posts/${canonicalSlug}/`;
 const siteUrl = config.site.url.replace(/\/$/, "");
 const canonicalUrl = `${siteUrl}${canonicalPath}`;

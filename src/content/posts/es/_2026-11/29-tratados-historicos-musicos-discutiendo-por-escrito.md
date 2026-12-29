@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Tratados históricos: Músicos del siglo XVIII discutiendo por escrito"
 description: El público actual suele tratar a la música antigua como una disciplina educada de museo, pero los tratados del siglo XVIII revelan un campo de batalla de orgullo herido, pasivo-agresividad y feroces guerras de estilo.
 slug: tratados-historicos-musicos-discutiendo-por-escrito
+translationOf: historical-treatises-musicians-arguing-in-print
 pubDatetime: 2026-11-29T10:00:00+01:00
 featured: false
 draft: false

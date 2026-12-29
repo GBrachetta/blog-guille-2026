@@ -18,6 +18,9 @@ const posts = defineCollection({
       tags: z.array(z.string()).default(["others"]),
       ogImage: image().or(z.string()).optional(),
       description: z.string(),
+      // Spanish posts: slug of the English version. "none" in either language
+      // means the post is not translated. See docs/language-pairs.md
+      translationOf: z.string().optional(),
       canonicalURL: z.string().optional(),
       hideEditPost: z.boolean().optional(),
       hideToc: z.boolean().optional(),

@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Del clave a la terminal: vivir en dos siglos a la vez"
 description: "Qué pasa cuando te pasás media vida dirigiendo música del siglo XVIII y la otra media peleándote con React y Django."
 slug: del-clave-a-la-terminal
+translationOf: from-the-harpsichord-to-the-terminal
 pubDatetime: 2026-12-30T10:00:00+01:00
 featured: false
 draft: false

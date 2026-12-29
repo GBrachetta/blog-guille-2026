@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Bach y los límites de la computación"
 description: "En el Contrapunctus VII, Bach estira, da vuelta y encima un mismo sujeto de fuga. Las cuentas las hace cualquiera. Que suene a música es otro cantar."
 slug: bach-y-los-limites-de-la-computacion
+translationOf: bach-and-the-limits-of-computation
 pubDatetime: 2026-12-13T10:00:00+01:00
 featured: false
 draft: false

@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Cómo le enseñé a mi cama a cegarme a las 3 de la mañana"
 description: "Cómo intentar encender la luz del dormitorio sólo cuando no hay nadie durmiendo terminó en aprender a soldar, meter cuatro sensores bajo el colchón y ser encandilado a las 3 de la mañana por mi propio pie."
 slug: como-le-ensene-a-mi-cama-a-cegarme-a-las-3-am
+translationOf: six-hours-to-save-three-seconds
 pubDatetime: 2026-11-17T10:30:00+01:00
 featured: false
 draft: false

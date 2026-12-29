@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Por qué los sitios web de músicos siguen pareciendo de 2004 (y cómo arreglarlos)"
 description: "Retratos dramáticos en blanco y negro, música que arranca sola y calendarios de conciertos de 2019: una crítica con cariño desde los dos lados del mostrador."
 slug: por-que-los-sitios-web-de-musicos-siguen-pareciendo-de-2004
+translationOf: building-websites-for-musicians
 pubDatetime: 2026-11-20T14:00:00+01:00
 featured: false
 draft: false

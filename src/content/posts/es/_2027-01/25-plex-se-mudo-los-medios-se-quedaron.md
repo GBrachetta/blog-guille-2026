@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "El servidor de medios se mudó. Las películas no."
 description: "Plex pasó del NAS a su propio contenedor en Proxmox, mientras la biblioteca quedó en el almacenamiento de red."
 slug: plex-se-mudo-los-medios-se-quedaron
+translationOf: plex-moved-media-stayed-put
 pubDatetime: 2027-01-25T10:00:00+01:00
 featured: false
 draft: false

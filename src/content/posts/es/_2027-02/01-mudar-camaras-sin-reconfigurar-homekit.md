@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Mudar las cámaras sin volver a configurar HomeKit"
 description: "Cómo mudé Scrypted a su propio contenedor, restauré su configuración y le di acceso a los gráficos Intel para procesar video."
 slug: mudar-camaras-sin-reconfigurar-homekit
+translationOf: moving-cameras-without-repairing-homekit
 pubDatetime: 2027-02-01T10:00:00+01:00
 featured: false
 draft: false
