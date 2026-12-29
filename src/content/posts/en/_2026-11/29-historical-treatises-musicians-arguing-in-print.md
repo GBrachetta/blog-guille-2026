@@ -14,7 +14,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/29.png
 ---
 
-![Engraving of two men in wigs arguing over an open treatise: one jabs a finger at the page, furious, and the other clutches his forehead](@/assets/images/2026-11/29.png)
+![Vintage boxing poster titled "Rumble in the Pit": Mattheson versus Handel, in facing profiles and curly wigs, Hamburg, 1704. Also fighting: Quantz against C.P.E. Bach, Couperin against all foreigners, and Raguenet against Lecerf](@/assets/images/2026-11/29.png)
 
 Modern audiences have an unfortunate habit of treating early music as if it were an afternoon tea party in an Austrian palace.
 
