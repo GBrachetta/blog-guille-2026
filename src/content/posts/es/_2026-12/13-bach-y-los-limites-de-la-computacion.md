@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2026-12/13.png
 ---
 
-![Imagen](@/assets/images/2026-12/13.png)
+![Molde de costura plegado con el sujeto del Contrapunctus VII en tres talles, S, M y L, y una línea para doblar y obtener el inversus. Las instrucciones dicen: cortar cuatro voces, dejar margen para los adornos](@/assets/images/2026-12/13.png)
 
 Desconfío un poco de una música que podés dar vuelta, estirar, achicar y poner a convivir con varias copias de sí misma sin que se venga todo abajo.
 
