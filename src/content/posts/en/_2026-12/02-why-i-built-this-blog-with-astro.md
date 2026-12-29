@@ -37,7 +37,7 @@ That brought me to [Astro](https://astro.build/). Instead of sending a massive b
 
 I started with the [AstroPaper](https://github.com/satnaing/astro-paper) theme, adjusted the layout, brought in my typography, and added dark mode and Open Graph images.
 
-The beauty of this setup is longevity. If Astro or Netlify completely disappear ten years from now, my blog is not trapped in an SQL export. It is just a folder of readable Markdown text sitting on my drive.
+What I like most is that it will last. If Astro or Netlify completely disappear ten years from now, I still have a folder of readable Markdown text sitting on my drive.
 
 ## Pages CMS for the lazy moments
 

@@ -24,7 +24,7 @@ Anyone who has spent twenty minutes reading the actual performance treatises lef
 
 The eighteenth-century musical world was not a polite garden. It was a pit of vipers. Behind the velvet waistcoats and Latin prefaces lay an intellectual battlefield where composers and performers savaged each other in print, traded devastating personal insults, and fought bitter stylistic civil wars over everything from fingerings to trills.
 
-When you open a historical treatise, you are not reading an objective textbook. You are reading a manifesto written by someone who was furious at his colleagues.
+When you open a historical treatise, you expect an objective textbook and you get a manifesto written by someone who was furious at his colleagues.
 
 ## The art of passive-aggressive pedagogy
 
@@ -90,4 +90,4 @@ In doing so, we miss the entire spirit of the literature.
 
 Couperin, Quantz, C.P.E. Bach, and Mattheson were not compiling museum rules. They were defending their territory, insulting their competitors, protecting their livelihoods, and making impassioned pleas for what they believed was good taste.
 
-The treatises are not manuals of obedience. They are dispatch notes from the front lines of an artistic revolution. The least we can do, when we put our hands on the keys, is play with the same fire that drove them to write them in the first place.
+The treatises are dispatches from the front lines of an artistic revolution. The least we can do, when we put our hands on the keys, is play with the same fire that drove them to write them in the first place.

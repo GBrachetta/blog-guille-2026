@@ -53,7 +53,7 @@ In the early days of this setup, my Good Night automation was arrogant. It had a
 
 The logic was pure, elegant, and completely unlivable.
 
-If you execute a blind blackout across the entire house at eleven at night, you do not achieve domestic tranquility. You achieve chaos.
+If you execute a blind blackout across the entire house at eleven at night, what you get is chaos, with witnesses.
 
 Down the hall, someone is inevitably standing in front of the bathroom mirror with toothpaste foam on their chin, suddenly plunged into pitch darkness without warning. Upstairs in the attic, the teenagers (whose internal circadian clocks consider 23:00 to be early afternoon) find their desk lamps extinguished in the middle of writing an essay or watching a video.
 

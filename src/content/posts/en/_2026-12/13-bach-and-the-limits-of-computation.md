@@ -16,7 +16,7 @@ ogImage: ../../../../assets/images/2026-12/13.png
 
 There is something mildly suspicious about a piece of music that can be turned upside down, stretched, compressed, and made to coexist with several versions of itself without falling apart.
 
-To a programmer, that sounds like a well-designed system. To a contrapuntist, it is Tuesday. In _The Art of Fugue_, Johann Sebastian Bach takes one subject and puts it through a remarkable number of transformations. _Contrapunctus VII_ is a particularly good place to watch the machinery at work, because its title announces the game: _per augmentationem et diminutionem_, by augmentation and diminution.
+To a programmer, that sounds like a well-designed system. To a contrapuntist, it is an ordinary Tuesday. In _The Art of Fugue_, Johann Sebastian Bach takes one subject and puts it through a remarkable number of transformations. _Contrapunctus VII_ is a particularly good place to watch the machinery at work, because its title announces the game: _per augmentationem et diminutionem_, by augmentation and diminution.
 
 The words sound more intimidating than the operations. Augmentation makes the notes longer. Diminution makes them shorter. Inversion turns the melodic intervals in the opposite direction. Stretto brings a new statement in before the previous one has finished. Those are clear rules. The music is what happens when Bach makes them share four voices and a limited amount of time.
 
@@ -105,7 +105,7 @@ A program can make the transformations explicit. It can show that one line is fo
 
 But a model always chooses what to keep. Our little Python list keeps pitch and duration. It leaves out the score’s notation, the voices around the subject, the harmony, the tuning, the instrument, and the performer’s decisions about articulation and phrasing. Add more of those details and the model gets richer. It still does not become the composition.
 
-Bach’s achievement is not just that he can transform a subject. It is that the transformations remain audible as the same family of ideas, while each new version changes the balance of the whole. The arithmetic is straightforward. The musical judgement is the part that refuses to fit in a one-line function.
+Plenty of people can transform a subject. Bach does it and you still hear the same family, while each new version changes the balance of the whole. The arithmetic is straightforward. The musical judgement is the part that refuses to fit in a one-line function.
 
 A fugue has structure, and parts of that structure can be modelled. But a fugue is not an algorithm waiting to be run. The code can follow the notes. Bach still gets the last word.
 

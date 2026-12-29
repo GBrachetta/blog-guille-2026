@@ -22,7 +22,7 @@ It was a Tuesday evening in November. I walked into the house with four heavy ba
 
 I stood there in the hallway with my arms full and realized I was ruined. Six months without pressing a wall switch does strange things to a person. If someone asks me to flick one now, I take it as a minor personal insult.
 
-Voice assistants are just as bad. Shouting _"Hey Siri, dim the reading lamp to 70%"_ while your partner is trying to concentrate in the same room isn't futuristic. It's yelling at a deaf cylinder like a lunatic in your own living room. If I have to negotiate with an appliance out loud, the system has already lost. Good automation is quiet. The house should notice what's happening, do the math, and stay out of the way.
+Voice assistants are just as bad. Shouting _"Hey Siri, dim the reading lamp to 70%"_ while your partner is trying to concentrate in the same room is supposed to be the future. In practice, you are yelling at a deaf cylinder like a lunatic in your own living room. If I have to negotiate with an appliance out loud, the system has already lost. Good automation is quiet. The house should notice what's happening, do the math, and stay out of the way.
 
 Pulling that off without catching the curtains on fire takes real hardware underneath. That's how my utility cupboard slowly turned into a small server room.
 
@@ -64,6 +64,6 @@ Try rehearsing in Amsterdam all afternoon and then driving back in the dark and 
 
 I don't touch my phone on the drive. Home Assistant watches my commute telemetry, and when it estimates I'm an hour from home, it preheats the oven on its own. If I left a casserole or bread dough ready in the cold oven earlier that day, dinner is practically waiting when we arrive, and our Nuki smart lock senses we're approaching and unlatches the door before we're digging for keys in the rain. Walk inside, hang up your coat, smell something hot finishing up, and pour tea without touching a switch or key all day.
 
-People can mock over-engineered homes all they like. Coming home on a miserable Dutch night to hot food and a warm house doesn't make you feel like a nerd. It makes you feel like a king who accidentally learned YAML.
+People can mock over-engineered homes all they like. Coming home on a miserable Dutch night to hot food and a warm house makes you feel like a king who accidentally learned YAML.
 
 Keeping the lights quiet and dinner timed is the easy part. In Part 2, things escalate: sensors in every corner, power-draw curves on the washing machine so damp laundry doesn't sour, and Waze commute tracking so the HomePod calls out Nina's arrival down to the minute.
