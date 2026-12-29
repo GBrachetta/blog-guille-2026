@@ -12,8 +12,10 @@ tags:
   - clave
   - software
   - javascript
-ogImage: ../../../../assets/images/2026-11/dice-game.png
+ogImage: ../../../../assets/images/2026-11/17-musical-dice.png
 ---
+
+![Tapa de un juego de mesa de los años 60 llamado "Musical Dice", con dos dados que tienen notas en lugar de puntos. Promete 8.916.100.448.256 minués, para un jugador más los vecinos, de 8 a 270 años, y 17 millones de años de juego. No incluye compositor](@/assets/images/2026-11/17-musical-dice.png)
 
 En el siglo XVIII había un juego de salón muy popular llamado _Musikalisches Würfelspiel_, o juego de dados musical. El más famoso de todos se publicó en 1792 y se le atribuyó a Mozart. La idea es sencilla: tenés un grupo de fragmentos musicales breves y una tabla de números. Tirás dos dados por cada compás, buscás el fragmento correspondiente en la tabla y vas armando una pieza musical completa, sin necesidad de saber absolutamente nada de composición.
 
@@ -21,7 +23,7 @@ Hace un tiempo me puse a buscar una versión decente en internet. La gran mayor�
 
 Como paso la mitad de mi vida metido en la música barroca y la otra mitad escribiendo código, pensé que podía armar algo bastante mejor. De ahí nació [Musical Dice](https://gbrachetta.github.io/Musical-Dice/).
 
-![Musical Dice](@/assets/images/2026-11/dice-game.png)
+![La aplicación Musical Dice: doce minués originales y una cuadrícula para elegir los fragmentos. Acá hay algunos minués apagados, por eso muestra menos combinaciones](@/assets/images/2026-11/dice-game.png)
 
 ## Escribir la música primero
 
