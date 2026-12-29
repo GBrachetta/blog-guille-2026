@@ -12,7 +12,7 @@ tags:
 ogImage: ../../../../assets/images/2027-01/11.png
 ---
 
-![One Mini PC, Several Very Small Servers](@/assets/images/2027-01/11.png)
+![An architect’s floor plan of a mini PC as if it were a flat, with one room each for Home Assistant, Scrypted, Plex and Docker, joined by a corridor that is Proxmox](@/assets/images/2027-01/11.png)
 
 Once the mini PC arrived, the first temptation was to install everything directly on it. That would have worked for about five minutes, followed by the traditional home-lab question: what have I just broken?
 
