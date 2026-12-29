@@ -19,6 +19,7 @@ export const postSlugsEnToEs: Record<string, string> = {
   "why-i-built-this-blog-with-astro": "por-que-construi-este-blog-con-astro",
   "bach-and-the-limits-of-computation": "bach-y-los-limites-de-la-computacion",
   "from-the-harpsichord-to-the-terminal": "del-clave-a-la-terminal",
+  "1305-books-and-no-excuses": "1305-libros-y-ninguna-excusa",
   "a-mini-pc-beside-the-nas": "una-mini-pc-al-lado-de-la-nas",
   "one-mini-pc-several-servers": "una-mini-pc-varios-servidores",
   "moving-home-assistant-without-forgetting":
