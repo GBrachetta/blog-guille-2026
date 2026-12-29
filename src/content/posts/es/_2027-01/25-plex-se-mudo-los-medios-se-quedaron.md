@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2027-01/25.png
 ---
 
-![El servidor de medios se mudó. Las películas no.](@/assets/images/2027-01/25.png)
+![Afiche de cine italiano, "Via col NAS": el mini PC proyecta la película y los rollos siguen guardados en el NAS](@/assets/images/2027-01/25.png)
 
 Cuando mudé Plex, no mudé las películas. Eso habría convertido una migración chica en un fin de semana larguísimo copiando archivos, y el Synology podía seguir guardando la biblioteca sin problema.
 

@@ -12,7 +12,7 @@ tags:
 ogImage: ../../../../assets/images/2027-01/25.png
 ---
 
-![The Media Server Moved. The Media Stayed Put.](@/assets/images/2027-01/25.png)
+![Italian film poster, "Via col NAS": the mini PC projects the film while the reels stay in the NAS](@/assets/images/2027-01/25.png)
 
 When I moved Plex, I did not move the films. That would have turned a small server migration into a very long file-copying weekend, and the Synology was perfectly capable of continuing to store the library.
 
