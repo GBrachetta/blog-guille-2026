@@ -1,8 +1,8 @@
 ---
 author: Guillermo Brachetta
-title: "Where Do You Put a Decade of Photos?"
+title: "Where Do You Put 25 Years of Photos?"
 description: "Immich runs on the mini PC, its database stays on NVMe, and the originals live on network storage. Then came the archive cleanup."
-slug: where-do-you-put-a-decade-of-photos
+slug: where-do-you-put-25-years-of-photos
 pubDatetime: 2027-02-08T10:00:00+01:00
 featured: false
 draft: false
@@ -12,7 +12,7 @@ tags:
 ogImage: ../../../../assets/images/2027-02/08.png
 ---
 
-![Where Do You Put a Decade of Photos?](@/assets/images/2027-02/08.png)
+![A 35 mm contact sheet marked in grease pencil: four identical sunsets, a finger, a tiny moon, a tangle of cables, a harpsichord and a cake for 25 years](@/assets/images/2027-02/08.png)
 
 A photo library asks for two things that pull in opposite directions. The application wants a fast database and search index. The originals want a lot of storage, preferably somewhere that is already backed up. Putting everything on one drive is easy to describe, but not always the best arrangement.
 

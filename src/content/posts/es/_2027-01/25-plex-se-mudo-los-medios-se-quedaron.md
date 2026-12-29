@@ -1,7 +1,7 @@
 ---
 author: Guillermo Brachetta
 title: "El servidor de medios se mudó. Las películas no."
-description: "Plex pasó del NAS a su propio contenedor en Proxmox, mientras la biblioteca quedó en el almacenamiento de red."
+description: "Plex pasó del NAS a su propio contenedor en Proxmox, y las películas ni se movieron."
 slug: plex-se-mudo-los-medios-se-quedaron
 translationOf: plex-moved-media-stayed-put
 pubDatetime: 2027-01-25T10:00:00+01:00
@@ -13,24 +13,24 @@ tags:
 ogImage: ../../../../assets/images/2027-01/25.png
 ---
 
-![Afiche de cine italiano, "Via col NAS": el mini PC proyecta la película y los rollos siguen guardados en el NAS](@/assets/images/2027-01/25.png)
+![Afiche de cine italiano, "Via col NAS": la mini PC proyecta la película y los rollos siguen guardados en el NAS](@/assets/images/2027-01/25.png)
 
-Cuando mudé Plex, no mudé las películas. Eso habría convertido una migración chica en un fin de semana larguísimo copiando archivos, y el Synology podía seguir guardando la biblioteca sin problema.
+Cuando mudé Plex, las películas se quedaron donde estaban. Mudarlas también habría convertido un cambio chico en un fin de semana entero mirando una barra de progreso, y el Synology podía seguir guardándolas sin ningún problema.
 
-Plex ahora corre en su propio contenedor Linux en la mini PC. Cuando lo mudé por primera vez, los videos se quedaron en el NAS y se montaron en el contenedor por NFS. Plex indexaba y servía las reproducciones; el NAS aportaba los archivos grandes. Esa era la división que buscaba: poner el cálculo donde sirve y dejar el archivo donde ya funciona.
+Plex vive ahora en su propio contenedor Linux, en la mini PC. Al principio los videos siguieron todos en el NAS, y el contenedor los veía por la red, a través de NFS. Plex arma el catálogo y reproduce. El NAS pone las películas. Era justo lo que buscaba: que cada uno haga lo que sabe hacer.
 
-## Montar solo lo que Plex necesita
+## Que Plex vea sólo lo suyo
 
-Un contenedor no ve automáticamente todas las carpetas del anfitrión ni del NAS. Monté las carpetas de medios en el anfitrión Proxmox y después pasé al contenedor de Plex solo los directorios que necesita. Así Plex accede a sus bibliotecas sin convertir todo el NAS en una carpeta compartida gigante.
+Un contenedor no ve por arte de magia las carpetas del NAS, ni tampoco las del equipo donde corre. Primero monté las carpetas de películas en Proxmox y después le pasé al contenedor sólo las que Plex necesita. El resto del NAS no es asunto suyo.
 
-También configuré los montajes para tolerar el orden de inicio. Después de un corte, el NAS puede tardar más que la mini PC en arrancar. Los montajes automáticos de red permiten que las carpetas aparezcan cuando hacen falta, sin exigir que el NAS esté listo antes que el anfitrión. Es un detalle chico con bastante influencia en si reiniciar termina siendo un proyecto para toda la mañana.
+También pensé en qué pasa cuando se corta la luz. El NAS puede tardar más en arrancar que la mini PC, así que configuré las carpetas para que se conecten recién cuando alguien las pide. De ese modo Proxmox no se queda esperando al NAS. Es una pavada de configuración, pero define si reiniciar te lleva un minuto o la mañana entera.
 
-Cuando Plex arrancó en el nuevo anfitrión, reclamé el servidor y sincronicé el historial de reproducción desde mi cuenta. Revisé las bibliotecas y la reproducción antes de apagar el servidor viejo. Las aplicaciones del televisor no tenían por qué enterarse de que el servidor se había mudado.
+Con Plex ya andando en su casa nueva, reclamé el servidor desde mi cuenta y sincronicé el historial de lo que ya habíamos visto. Antes de apagar el viejo, revisé las bibliotecas y probé que las películas se reprodujeran. Los televisores no tenían por qué enterarse de nada.
 
-Desde entonces, el almacenamiento fue cambiando. Más adelante copié una biblioteca de películas seleccionada a un disco USB de 2 TB conectado a la mini PC. Ahora Plex lee desde más de un lugar. No hacía falta mudar todo el archivo ni ponerlo entero en el NVMe interno para darle a Plex su propio servidor.
+Con el tiempo fui moviendo algunas cosas. Copié una selección de películas a un disco USB de 2 TB enchufado a la mini PC, así que Plex ahora lee de más de un lugar. Para darle su propio servidor no hizo falta mudar toda la colección ni meterla en el disco interno.
 
-## Los archivos siguen siendo lo importante
+## Sin películas no hay cine
 
-La base de datos de Plex, los afiches y el proceso del servidor usan ahora el almacenamiento local de la mini PC. Los medios están repartidos entre el almacenamiento de red y el disco USB conectado. Es cómodo, pero significa que Plex depende de que ambos montajes estén disponibles. Si desaparece cualquiera de los dos, el servidor puede seguir encendido aunque una parte de la biblioteca no esté. Un proceso en verde no garantiza una noche de películas.
+La base de datos de Plex, los afiches y el programa están en el disco de la mini PC. Las películas están repartidas entre el NAS y el disco USB. Es cómodo, pero Plex depende de los dos. Si falta uno, el servidor sigue prendido lo más campante, con la mitad del catálogo desaparecido. Que en el panel esté todo en verde no quiere decir que esa noche haya película.
 
-Me gusta esta disposición porque evita copiar un archivo enorme solo para mudar la aplicación que lo indexa. El servidor se puede reconstruir por separado de los medios. La próxima pregunta es cuánto de este enfoque sirve para un servicio que necesita descubrir cámaras y conservar las vinculaciones con HomeKit.
+Aun así me gusta, porque no tuve que copiar una colección enorme para mudar el programa que la ordena. Si un día tengo que armar el servidor de nuevo, las películas ni se tocan. La próxima mudanza es más delicada: las cámaras, que además tienen que seguir llevándose bien con HomeKit.
