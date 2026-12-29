@@ -14,7 +14,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/23.png
 ---
 
-![Image](@/assets/images/2026-11/23.png)
+![A care label sewn onto a towel, with instructions for the house: do not leave in drum, do not wave arms, read flat, do not light in sun, boil 34 minutes from Nina. Made of 55% sensors, 30% radar, 14% patience and 1% cotton](@/assets/images/2026-11/23.png)
 
 In [Part 1](/posts/my-home-assistant-setup-part-1/), I confessed how my adult dignity dissolved into total spoiledness: running a Synology virtual machine with 6 GB of RAM, putting flush Zigbee outlets everywhere, and refusing to touch a wall switch or yell at voice assistants.
 
