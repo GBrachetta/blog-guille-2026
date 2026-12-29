@@ -14,7 +14,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/30.png
 ---
 
-![Image](@/assets/images/2026-11/30.png)
+![Dibujo de línea de un clavecinista con peluca, transpirando frente a una hoja enorme que sólo tiene cuatro notas de bajo y unas pocas cifras](@/assets/images/2026-11/30.png)
 
 Si alguna vez mirás por encima del hombro de un clavecinista durante un concierto, podrías pensar que se equivocó de partitura.
 

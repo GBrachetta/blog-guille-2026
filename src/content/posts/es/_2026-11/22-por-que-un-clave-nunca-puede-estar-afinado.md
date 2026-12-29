@@ -14,7 +14,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/22.png
 ---
 
-![Image](@/assets/images/2026-11/22.png)
+![El círculo de quintas dibujado como un anillo que no llega a cerrar: queda un hueco en el Do, marcado con un signo de exclamación](@/assets/images/2026-11/22.png)
 
 Si le preguntás a cualquiera por qué un clavecinista pasa veinte minutos afinando antes de un concierto, lo primero que hacen es echarle la culpa al clima.
 

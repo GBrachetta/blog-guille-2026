@@ -14,7 +14,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/17.png
 ---
 
-![Image](@/assets/images/2026-11/17.png)
+![Line drawing of a man lying awake in bed at 3:00, one foot reaching for the floor. Under the mattress, a tangle of wires leads to a small circuit board](@/assets/images/2026-11/17.png)
 
 Nobody starts using Home Assistant expecting to spend a weekend soldering wires to tuck under a mattress.
 

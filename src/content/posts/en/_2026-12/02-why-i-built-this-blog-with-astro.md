@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2026-12/02.png
 ---
 
-![Image](@/assets/images/2026-12/02.png)
+![Line drawing of a huge construction crane lowering a single tiny nail into an empty browser window, while a man in a hard hat supervises](@/assets/images/2026-12/02.png)
 
 Every developer who decides to start a blog has to pass through the exact same ritual first: spending three weeks over-engineering the publishing engine, adjusting syntax theme colors at two in the morning, tweaking fonts by fractions of a millimeter, and then, having successfully built the ultimate writing platform, never writing a single post.
 

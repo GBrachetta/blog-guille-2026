@@ -15,7 +15,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/17.png
 ---
 
-![Image](@/assets/images/2026-11/17.png)
+![Dibujo de línea de un hombre despierto en la cama a las 3:00, con un pie buscando el piso. Debajo del colchón, una maraña de cables llega a una plaquita electrónica](@/assets/images/2026-11/17.png)
 
 Nadie empieza a usar Home Assistant pensando que se va a pasar el fin de semana soldando cables para meterlos abajo de un colchón.
 

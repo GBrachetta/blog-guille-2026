@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/20.jpeg
 ---
 
-![Website](@/assets/images/2026-11/20.jpeg)
+![Parody of an old violinist's website: black and gold, a brooding portrait against a brick wall, a music player at full volume and a button to download a locked biography in PDF](@/assets/images/2026-11/20.jpeg)
 
 Being both a musician and a web developer means spending a lot of time looking at classical musicians' websites. I've built my own and put together sites for colleagues too, including the Dutch harpsichordist and clavichordist [Menno van Delft](https://www.mennovandelft.com/).
 
