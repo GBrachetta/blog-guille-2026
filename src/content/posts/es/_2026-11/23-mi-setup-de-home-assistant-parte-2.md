@@ -15,7 +15,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/23.png
 ---
 
-![Image](@/assets/images/2026-11/23.png)
+![Etiqueta de lavado cosida a una toalla, con instrucciones para la casa: no olvidar en el tambor, no agitar los brazos, leer en plano, no encender al sol y hervir a 34 minutos de Nina. Composición: 55 % sensores, 30 % radar, 14 % paciencia, 1 % algodón](@/assets/images/2026-11/23.png)
 
 En la [Parte 1](/es/posts/mi-setup-de-home-assistant-parte-1/), confesé cómo mi dignidad de adulto funcional se disolvió en la comodidad más absoluta: levantar una máquina virtual en un NAS Synology con seis gigas de RAM, empotrar módulos Zigbee por todas las paredes y negarme rotundamente a tocar una tecla de luz o gritarle órdenes a un asistente de voz.
 
