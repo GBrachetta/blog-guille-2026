@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Automatizaciones que cuidan a otras automatizaciones"
 description: Comprás una lamparita inteligente para leer en la cama sin levantarte y, tres años después, estás escribiendo scripts centinela para vigilar a otros scripts en el placard de servicios.
 slug: automatizaciones-que-cuidan-a-otras-automatizaciones
+translationOf: automations-that-babysit-other-automations
 pubDatetime: 2026-11-27T10:00:00+01:00
 featured: false
 draft: false

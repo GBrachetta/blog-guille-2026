@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Mudar Home Assistant sin que la casa se olvide de todo"
 description: "Una migración cuidadosa de Home Assistant: copia reciente, cambio de identidad de red, restauración, pruebas y vuelta atrás posible."
 slug: mudar-home-assistant-sin-olvidos
+translationOf: moving-home-assistant-without-forgetting
 pubDatetime: 2027-01-18T10:00:00+01:00
 featured: false
 draft: false

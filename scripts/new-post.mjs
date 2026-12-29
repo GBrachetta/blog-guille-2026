@@ -44,12 +44,15 @@ try {
 	const offset = (await rl.question("UTC offset [+01:00]: ")).trim() || "+01:00";
 	if (!/^[+-](?:0\d|1[0-4]):[0-5]\d$/.test(offset)) throw new Error("Enter a UTC offset such as +01:00.");
 
+	let englishSlug = "";
 	for (const language of languages) {
 		const title = (await rl.question(`${language.toUpperCase()} title: `)).trim();
 		if (!title) throw new Error("Title cannot be empty.");
 		const suggestedSlug = slugify(title);
 		const slug = (await rl.question(`${language.toUpperCase()} slug [${suggestedSlug}]: `)).trim() || suggestedSlug;
 		if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error("Use lowercase letters, numbers, and single hyphens in slugs.");
+		if (language === "en") englishSlug = slug;
+		else if (!englishSlug) englishSlug = (await rl.question("Slug of the English version [none]: ")).trim() || "none";
 		const description = (await rl.question(`${language.toUpperCase()} description (optional): `)).trim();
 		const tagsInput = (await rl.question(`${language.toUpperCase()} tags, comma-separated (optional): `)).trim();
 		const tags = tagsInput ? tagsInput.split(",").map((tag) => tag.trim()).filter(Boolean) : [];
@@ -61,6 +64,11 @@ try {
 			`title: ${quote(title)}`,
 			`description: ${quote(description)}`,
 			`slug: ${slug}`,
+			...(language === "es"
+				? [`translationOf: ${englishSlug}`]
+				: languages.length === 1
+					? ["translationOf: none"]
+					: []),
 			`pubDatetime: ${date}T${time}:00${offset}`,
 			"featured: false",
 			"draft: true",

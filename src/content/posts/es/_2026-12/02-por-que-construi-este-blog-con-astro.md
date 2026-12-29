@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Por qué construí este blog con Astro, Pages CMS y Remark42"
 description: Cómo armé un blog estático y veloz que vive en Git, tiene un editor visual cuando lo necesito y aloja comentarios privados sin rastreo.
 slug: por-que-construi-este-blog-con-astro
+translationOf: why-i-built-this-blog-with-astro
 pubDatetime: 2026-12-02T15:00:00+01:00
 featured: false
 draft: false

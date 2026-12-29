@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Basso continuo: Cuando el compositor solo escribe la mitad de las notas"
 description: Por qué tocar bajo cifrado en el clave se parece menos a leer música clásica y más a una negociación de emergencia frente al público.
 slug: basso-continuo-live-coding-en-1680
+translationOf: basso-continuo-live-coding-in-1680
 pubDatetime: 2026-11-30T10:00:00+01:00
 featured: false
 draft: false

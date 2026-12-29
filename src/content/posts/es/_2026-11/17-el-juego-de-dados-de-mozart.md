@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "El juego de dados de Mozart"
 description: "Cómo compuse la música y escribí el código en JavaScript para mi propia versión del juego de dados musical de Mozart."
 slug: el-juego-de-dados-de-mozart
+translationOf: mozarts-dice-game
 pubDatetime: 2026-11-17T09:30:00+01:00
 featured: true
 draft: false

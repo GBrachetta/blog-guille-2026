@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Por qué un clave nunca puede estar afinado (y por qué eso es maravilloso)"
 description: "La imposibilidad matemática detrás de los teclados, y cómo la imperfección de los temperamentos históricos crea una paleta de colores que los pianos modernos tiraron a la basura."
 slug: por-que-un-clave-nunca-puede-estar-afinado
+translationOf: why-a-harpsichord-is-never-in-tune
 pubDatetime: 2026-11-22T12:00:00+01:00
 featured: false
 draft: false

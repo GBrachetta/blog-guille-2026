@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Mi setup de Home Assistant (Parte 2): Telemetría, matrimonio y el arte de no preguntar jamás '¿Por dónde venís?'"
 description: "Multisensores en cada rincón inimaginable, curvas de consumo para el lavarropas y un HomePod que consulta el tráfico de Waze para anunciar la llegada de Nina al minuto exacto."
 slug: mi-setup-de-home-assistant-parte-2
+translationOf: my-home-assistant-setup-part-2
 pubDatetime: 2026-11-23T10:00:00+01:00
 featured: false
 draft: false

@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Cuando se corta la luz, los servidores necesitan un plan"
 description: "Un servidor UPS en Synology, NUT en Proxmox, apagado ordenado de invitados y reinicio automático forman mi plan ante un corte."
 slug: cuando-se-corta-la-luz
+translationOf: when-the-power-goes-out
 pubDatetime: 2027-02-15T10:00:00+01:00
 featured: false
 draft: false

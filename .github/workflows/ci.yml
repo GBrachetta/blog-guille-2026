@@ -10,6 +10,10 @@ on:
       - edited
       - synchronize
       - reopened
+  # Also on master, so a failed check is reported by email after a push
+  push:
+    branches:
+      - master
   workflow_call:
 
 jobs:

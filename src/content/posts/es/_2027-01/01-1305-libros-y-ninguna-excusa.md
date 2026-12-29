@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "1305 libros y ninguna excusa"
 description: "De joven leía dos libros por semana. Para volver a eso mudé una biblioteca entera a un servidor propio, conecté un Kobo viejito y no leí una sola página en todo el día."
 slug: 1305-libros-y-ninguna-excusa
+translationOf: 1305-books-and-no-excuses
 pubDatetime: 2027-01-01T10:00:00+01:00
 featured: false
 draft: false

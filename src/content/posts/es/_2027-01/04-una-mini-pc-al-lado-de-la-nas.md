@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "La NAS no necesitaba reemplazo. Necesitaba una compañera"
 description: "Por qué sumé una mini PC GEEKOM al lado de mi NAS Synology y le di a cada equipo un trabajo más adecuado."
 slug: una-mini-pc-al-lado-de-la-nas
+translationOf: a-mini-pc-beside-the-nas
 pubDatetime: 2027-01-04T10:00:00+01:00
 featured: false
 draft: false

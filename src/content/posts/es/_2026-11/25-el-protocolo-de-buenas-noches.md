@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "El protocolo de buenas noches: Preparando el búnker para dormir"
 description: A las 23:00, un webhook desde el iPhone dispara el apagado general. Dos cerraduras inteligentes se traban, bajan las persianas, el termostato baja a 18 °C y Home Assistant negocia la paz doméstica.
 slug: el-protocolo-de-buenas-noches
+translationOf: the-good-night-protocol
 pubDatetime: 2026-11-25T23:00:00+01:00
 featured: false
 draft: false

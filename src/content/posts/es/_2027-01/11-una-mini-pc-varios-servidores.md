@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Una mini PC, varios servidores diminutos"
 description: "Cómo Proxmox convirtió una computadora compacta en espacios separados para Home Assistant, Plex, Scrypted y Docker."
 slug: una-mini-pc-varios-servidores
+translationOf: one-mini-pc-several-servers
 pubDatetime: 2027-01-11T10:00:00+01:00
 featured: false
 draft: false

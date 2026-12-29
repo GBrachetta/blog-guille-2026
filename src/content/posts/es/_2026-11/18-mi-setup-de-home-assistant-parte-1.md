@@ -3,6 +3,7 @@ author: Guillermo Brachetta
 title: "Mi setup de Home Assistant (Parte 1): La infraestructura de la comodidad absoluta"
 description: De una humilde máquina virtual de 2 GB en un NAS Synology a 128 GB de almacenamiento local, enchufes Zigbee embutidos por todos lados y la negativa rotunda a tocar una llave de luz física.
 slug: mi-setup-de-home-assistant-parte-1
+translationOf: my-home-assistant-setup-part-1
 pubDatetime: 2026-11-18T10:00:00+01:00
 featured: false
 draft: false

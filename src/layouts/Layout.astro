@@ -24,7 +24,7 @@ const {
 } = Astro.props;
 
 const socialImageURL = new URL(ogImage, Astro.site ?? Astro.url);
-const alternateUrls = getAlternateUrls(Astro.url.pathname);
+const alternateUrls = await getAlternateUrls(Astro.url.pathname);
 const isEs = (Astro.currentLocale ?? site.lang) === "es";
 const rssHref = getAssetPath(isEs ? "es/rss.xml" : "rss.xml");
 const rssTitle = isEs ? `${site.title} (Español)` : site.title;
@@ -55,10 +55,20 @@ const rssTitle = isEs ? `${site.title} (Español)` : site.title;
     <link rel="manifest" href={getAssetPath("site.webmanifest")} />
     <link rel="canonical" href={canonicalURL} />
 
-    <!-- Alternate hreflang tags for bilingual SEO -->
-    <link rel="alternate" hreflang="en" href={alternateUrls.en} />
-    <link rel="alternate" hreflang="es" href={alternateUrls.es} />
-    <link rel="alternate" hreflang="x-default" href={alternateUrls.xDefault} />
+    <!-- Alternate hreflang tags for bilingual SEO, only for translated pages -->
+    {
+      alternateUrls.hasTranslation && (
+        <>
+          <link rel="alternate" hreflang="en" href={alternateUrls.en} />
+          <link rel="alternate" hreflang="es" href={alternateUrls.es} />
+          <link
+            rel="alternate"
+            hreflang="x-default"
+            href={alternateUrls.xDefault}
+          />
+        </>
+      )
+    }
     <meta name="generator" content={Astro.generator} />
 
     <!-- Font -->
