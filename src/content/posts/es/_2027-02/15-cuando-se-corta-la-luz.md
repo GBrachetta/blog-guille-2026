@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2027-02/15.png
 ---
 
-![Cuando se corta la luz, los servidores necesitan un plan](@/assets/images/2027-02/15.png)
+![Tablero de partidas de una estación alemana en pleno corte de luz: Plex, Immich y los demás servicios salen en orden, y el NAS es el último tren](@/assets/images/2027-02/15.png)
 
 Un corte de luz es un momento bastante incómodo para descubrir que la computadora que maneja la domótica, las cámaras, el servidor de medios y el archivo de documentos no tiene un plan de apagado.
 

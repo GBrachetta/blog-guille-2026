@@ -12,7 +12,7 @@ tags:
 ogImage: ../../../../assets/images/2027-02/15.png
 ---
 
-![When the Power Goes Out, the Servers Need a Plan](@/assets/images/2027-02/15.png)
+![German station departure board during a power cut: Plex, Immich and the other services leave in order, and the NAS is the last train](@/assets/images/2027-02/15.png)
 
 A power cut is an inconvenient time to discover that the computer holding your home automation, camera service, media server and document archive has no shutdown plan.
 
