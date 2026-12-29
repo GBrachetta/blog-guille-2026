@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2027-01/04.png
 ---
 
-![La NAS no necesitaba reemplazo. Necesitaba una compañera](@/assets/images/2027-01/04.png)
+![Un remolcador con una mini PC por cabina arrastra, con un cable de red, un carguero que lleva una NAS y pilas de cajas de archivo](@/assets/images/2027-01/04.png)
 
 Un NAS es muy bueno siendo un NAS. Guarda archivos en silencio, responde cuando otro equipo se los pide y sigue trabajando mientras uno se olvida de que existe. Todo bien, hasta que empezás a pedirle a esa misma cajita de dos discos que sea servidor de archivos, de medios, de cámaras, de domótica y, ya que estamos, plataforma para cualquier aplicación que se te cruce.
 
