@@ -17,7 +17,7 @@ ogImage: ../../../../assets/images/2026-11/22.png
 
 Ask a harpsichordist why they spend twenty minutes tuning before a concert and people usually blame the weather.
 
-Wood and wire do shift when the room humidity changes—a harpsichord will drift out of tune if someone gives it a dirty look. Yet the real trouble isn't the wood. It's much more embarrassing than that: **you cannot mathematically tune a keyboard in tune.**
+Wood and wire do shift when the room humidity changes (a harpsichord will drift out of tune if someone gives it a dirty look). Yet the real trouble isn't the wood. It's much more embarrassing than that: **it is mathematically impossible to get a keyboard perfectly in tune.**
 
 This isn't a flaw in the build. It's a stubborn quirk of physics that musicians spent five centuries arguing over.
 
@@ -27,7 +27,7 @@ Here's the catch.
 
 Simple ratios give us the cleanest intervals. An octave is `2:1`, a pure fifth like C to G is `3:2`, and a pure major third like C to E is `5:4`.
 
-Sit down at a keyboard and tune twelve pure fifths in a row—C to G, G to D, D to A, all the way around until you land back on C—and you'd expect to hit the exact same pitch seven octaves up.
+Sit down at a keyboard and tune twelve pure fifths in a row (C to G, G to D, D to A, all the way around until you land back on C) and you'd expect to hit the exact same pitch seven octaves up.
 
 Instead, you overshoot by roughly a quarter of a semitone (the Pythagorean comma). Stack four pure fifths to build a major third, and the result is painfully wide, buzzing in the room like a trapped wasp.
 
@@ -35,7 +35,7 @@ Nature handed us clean octaves, fifths, and thirds, then made sure they couldn't
 
 ## Equal temperament: the grey compromise
 
-Since nobody wins an argument with physics, tuning a keyboard—what musicians call choosing a _temperament_—comes down to deciding where to dump the leftover error.
+Since nobody wins an argument with physics, tuning a keyboard (what musicians call choosing a _temperament_) comes down to deciding where to dump the leftover error.
 
 Modern pianos use **equal temperament**. Every fifth gets shaved slightly narrow and every major third gets stretched noticeably wide by the exact same fraction across all eighty-eight keys.
 
@@ -45,11 +45,11 @@ In the seventeenth and eighteenth centuries, players saw right through it. Why f
 
 ## Unequal temperaments: an entire palette of colors
 
-Baroque musicians leaned into the friction instead. With unequal temperaments—meantone, Vallotti, Werckmeister, Kirnberger—the compromises are spread unevenly on purpose.
+Baroque musicians leaned into the friction instead. With unequal temperaments (meantone, Vallotti, Werckmeister, Kirnberger), the compromises are spread unevenly on purpose.
 
 Here is where it gets interesting: **the "out-of-tuneness" isn't a side effect; it's the color.**
 
-Under equal temperament, keys only differ by overall pitch. A C major chord, an E major chord, and an A-flat major chord share the same interval proportions, just shifted up or down—like painting a whole gallery with tinted versions of the same primer.
+Under equal temperament, keys only differ by overall pitch. A C major chord, an E major chord, and an A-flat major chord share the same interval proportions, just shifted up or down, like painting a whole gallery with tinted versions of the same primer.
 
 In a historical temperament, each key carries its own grain, resonance, and _Affekt_:
 
@@ -64,6 +64,6 @@ When Bach, Couperin, or Purcell picked F minor, they weren't just choosing a key
 
 Once historical temperaments get into your ears, equal temperament can feel like walking through an airport terminal: neat, predictable, and short on character.
 
-When you watch a harpsichordist leaning over the soundboard with a tuning hammer, they aren't chasing some sterile, machine-like perfection. They're shaping how the instrument breathes—giving the music its shadows, warmth, and edge.
+When you watch a harpsichordist leaning over the soundboard with a tuning hammer, they aren't chasing some sterile, machine-like perfection. They're shaping how the instrument breathes, giving the music its shadows, warmth, and edge.
 
 Perfection would only make it dull.

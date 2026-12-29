@@ -46,7 +46,7 @@ Everyone knows the cycle: you load towels or sheets, hit start feeling organized
 
 You open the utility room door and get hit by that unmistakable sour smell of damp fabric sitting in a closed metal tub. Now you get to wash the whole load again and question your grip on basic adulting.
 
-Both our washer and dryer feed straight into Home Assistant. This isn't about showroom gimmicks—it's about knowing what's actually happening in the utility room.
+Both our washer and dryer feed straight into Home Assistant. This isn't about showroom gimmicks. It's about knowing what's actually happening in the utility room.
 
 I can start or adjust cycles remotely, watch which phase the machine is in, and get a heads-up when detergent or soap is running low so nobody launches a full cycle with half a spoonful left.
 
@@ -60,7 +60,7 @@ In any relationship, _"Where are you?"_ gets old fast. One person is navigating 
 
 Telemetry handles it instead: once Nina leaves the office and crosses a geofence, Home Assistant kicks off a script that checks live Waze traffic.
 
-Straight-line distance means nothing when you're dealing with canals, bottlenecks, and bridge openings. It looks at real highway conditions and estimates when she'll actually pull up—down to the minute.
+Straight-line distance means nothing when you're dealing with canals, bottlenecks, and bridge openings. It looks at real highway conditions and estimates when she'll actually pull up, down to the minute.
 
 In the living room, the HomePod chimes gently and says:
 
