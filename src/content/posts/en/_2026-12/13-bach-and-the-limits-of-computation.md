@@ -1,7 +1,7 @@
 ---
 author: Guillermo Brachetta
 title: "Bach and the Limits of Computation"
-description: "In Contrapunctus VII, Bach stretches, inverts, and overlaps a fugue subject. The arithmetic is simple. Making it sound like music is not."
+description: "In Contrapunctus VII, Bach stretches, flips and piles up a single fugue subject. Anyone can do the sums. Making them sound like music is another matter."
 slug: bach-and-the-limits-of-computation
 pubDatetime: 2026-12-13T10:00:00+01:00
 featured: false
@@ -14,33 +14,33 @@ ogImage: ../../../../assets/images/2026-12/13.png
 
 ![A folded sewing pattern showing the subject of Contrapunctus VII in three sizes, S, M and L, with a fold line that produces the inversus. The instructions say: cut four voices, allow extra for ornaments](@/assets/images/2026-12/13.png)
 
-There is something mildly suspicious about a piece of music that can be turned upside down, stretched, compressed, and made to coexist with several versions of itself without falling apart.
+I am a little suspicious of any music you can turn upside down, stretch, shrink and seat next to several copies of itself without the whole thing collapsing.
 
-To a programmer, that sounds like a well-designed system. To a contrapuntist, it is an ordinary Tuesday. In _The Art of Fugue_, Johann Sebastian Bach takes one subject and puts it through a remarkable number of transformations. _Contrapunctus VII_ is a particularly good place to watch the machinery at work, because its title announces the game: _per augmentationem et diminutionem_, by augmentation and diminution.
+To a programmer, that is a well-designed system. To a contrapuntist, it is an ordinary Tuesday. In _The Art of Fugue_, Johann Sebastian Bach takes a single subject and does everything to it. _Contrapunctus VII_ is an ideal place to spy on the machinery, because the title already tells you what the game is: _per augmentationem et diminutionem_, by augmentation and diminution.
 
-The words sound more intimidating than the operations. Augmentation makes the notes longer. Diminution makes them shorter. Inversion turns the melodic intervals in the opposite direction. Stretto brings a new statement in before the previous one has finished. Those are clear rules. The music is what happens when Bach makes them share four voices and a limited amount of time.
+In Latin it sounds alarming, but the operations are fairly simple. Augmentation makes the notes longer. Diminution makes them shorter. Inversion flips the direction of the intervals (what went up now goes down). And in a _stretto_, one voice comes in with the subject before the previous one has finished saying its piece, as happens at any Argentine table after dinner. Those are the rules. The music is what happens when Bach throws them all together, in four voices and with the clock running.
 
 ## The subject comes in several sizes
 
-It helps to separate the subject from its different versions. In the score, _rectus_ means the subject in its usual direction, while _inversus_ means its melodic inversion. That does not mean Bach literally flips a picture of the notes over. The contour turns: an upward interval is answered by corresponding downward motion, with the exact pitches shaped by the tonal context.
+Before going on, it helps to tell the subject from its versions. In the score, _rectus_ is the subject in its usual direction, and _inversus_ is its melodic inversion. Bach does not turn the page upside down, mind you. What gets flipped is the contour: where the melody climbed, it now descends, and the exact notes make themselves comfortable in the key.
 
-The other two operations change duration. If a quarter note becomes a half note, that is augmentation by a factor of two. If it becomes an eighth note, that is diminution by a factor of two. The pitches can stay the same while the subject takes up more or less time.
+The other two operations deal with time. If a quarter note becomes a half note, you have an augmentation to double the length. If it becomes an eighth note, a diminution to half. The notes can stay the same, they just take more or less time to go by.
 
-The opening of _Contrapunctus VII_ is already a transformed version. The tenor begins in diminution. The soprano enters in bar 2 with the subject inverted at its ordinary note values, and the alto follows in bar 3 with an inverted, diminished version. The bass enters in bar 5 with the subject in augmentation. So Bach does not begin by stating one clean theme and then start decorating it. He starts assembling a family of related shapes almost immediately. [A score-based analysis maps these early entries and their transformations](https://repository.up.ac.za/bitstreams/40ee69ea-f2b7-47d4-817f-060dad6bc788/download).
+The lovely part is that _Contrapunctus VII_ opens with the subject already in disguise. The tenor starts, in diminution. In bar 2 the soprano enters with the subject inverted, in its normal note values. In bar 3 the alto follows with a version that is inverted and diminished as well, and in bar 5 the bass arrives with the subject in augmentation. Any sensible host would introduce the theme first, nice and tidy, and decorate it later. Bach has half the family sitting at the table within five bars. [This score-based analysis maps the first entries and their transformations](https://repository.up.ac.za/bitstreams/40ee69ea-f2b7-47d4-817f-060dad6bc788/download).
 
 ## One line, four times longer
 
-The opening D in the tenor is a quarter note. Later, at bar 50, the soprano takes up the corresponding line an octave higher, with every note four times as long. What took the tenor two bars now takes the soprano eight.
+The D that opens the tenor line is a quarter note. Much later, in bar 50, the soprano picks up that same line an octave higher, with every note four times as long. What the tenor dispatched in two bars takes the soprano eight (nobody dares to rush her).
 
 ![The opening tenor in bars 1–2 and the augmented soprano in bars 50–57, shown in isolation.](../../../../assets/images/2026-12/bach-contrapunctus-vii.png)
 
-_The opening tenor in bars 1–2 and the soprano in bars 50–57. The score excerpt isolates the lines so their relationship is easier to see._
+_The tenor in bars 1–2 and the soprano in bars 50–57. The two lines are on their own here, so the family resemblance is easier to see._
 
-Within this fugue, the relationship is clear: the soprano statement lasts four times as long as the opening tenor statement. We can describe that transformation without bringing in the subject’s appearances in the earlier fugues.
+Within this fugue the relationship could not be clearer: the soprano's entry lasts four times as long as the tenor's. To describe it, we don't even need to ask what the subject had been up to in the earlier fugues.
 
-Even a tie makes a nice test. In the tenor, the first F in bar 2 is a quarter tied to a sixteenth, five sixteenth notes in total. In the soprano, that F becomes a whole note tied to a quarter across bars 56 and 57, twenty sixteenth notes. The second written note continues the sound; it is not attacked again.
+Even a tie lets you check the sums. In the tenor, the first F of bar 2 is a quarter note tied to a sixteenth: five sixteenths in total. In the soprano, that same F is a whole note tied to a quarter, across bars 56 and 57: twenty sixteenths. Five times four, twenty. The books balance. (The second note of the tie is not played again, it only prolongs the sound.)
 
-A small program can reproduce the duration and pitch changes. Here, each note is represented by its MIDI pitch and duration in sixteenth-note units. I combine the tied F into one event because this code models how long the note sounds, not how the notation draws the tie.
+A very short program can do all of this. Here, each note is a pair of numbers: its MIDI pitch and its duration, measured in sixteenth notes. I write the tied F as a single note, because the code cares about how long it sounds and has no opinion on how it is drawn.
 
 ```py
 # Each pair is (MIDI pitch, duration in sixteenth-note units).
@@ -59,9 +59,9 @@ def transform(events, duration_factor=1, semitones=0):
 soprano = transform(tenor, duration_factor=4, semitones=12)
 ```
 
-The function applies the same two operations to every event in the list. Adding twelve to a MIDI pitch raises it an octave; multiplying the duration by four gives the relationship between these two lines. Python does not know this is a soprano, or that Bach wrote it in bar 50. It just follows the instructions. That is exactly why the example is useful: it makes the transformation visible, then leaves us to ask why it works in the music.
+The function does the same thing to every note on the list. Add twelve to a MIDI pitch and it goes up an octave. Multiply the duration by four and you have the relationship between the two lines. Python has no idea that this is a soprano, or that Bach wrote it in bar 50. It does as it is told and goes home. That is why I like the example: it shows you the transformation with no clothes on, and leaves you with the interesting question, which is why it works as music.
 
-We could write an inversion function too. This one reflects MIDI pitches around an axis:
+You can also write a function for the inversion, which reflects the pitches around an axis:
 
 ```py
 def invert_chromatically(events, axis):
@@ -70,13 +70,13 @@ def invert_chromatically(events, axis):
 inverted = invert_chromatically(tenor, axis=62)
 ```
 
-That is a model of exact chromatic inversion, not a transcription of Bach’s line. In the score, inversion has to live in a tonal context, where the corresponding intervals may need adjustment. The code can reverse the direction of every semitone interval; deciding which notes belong in the key is another musical decision.
+But careful, because that is an exact chromatic inversion, and Bach wrote something else. In the score, the inversion has to live inside a key, and now and then an interval needs adjusting so that it doesn't disgrace the family. The code flips every semitone with admirable obedience. Deciding which notes belong in the key is a job for musicians.
 
-## When the transformations overlap
+## When they all start talking at once
 
-Stretto makes the problem more interesting. Instead of waiting for one statement of the subject to finish, Bach starts another while it is still under way. In the fourth stretto, the alto begins a diminished subject in bar 23. The tenor enters with an augmented version a quarter note later. Halfway through bar 24, the soprano adds an inverted, diminished version. Three statements are now moving at once, each with a different combination of direction and duration. [The score and analysis identify this as the fugue’s three-voice stretto](https://repository.up.ac.za/bitstreams/40ee69ea-f2b7-47d4-817f-060dad6bc788/download).
+With the _stretto_, things get more interesting. Bach has no intention of waiting for one voice to finish the subject, so he sends in another one halfway through. In the fourth _stretto_, the alto starts in bar 23 with the diminished subject. One quarter note later the tenor comes in with an augmented version. And in the middle of bar 24 the soprano joins them, inverted and diminished. That makes three versions of the same subject talking at once, each at its own speed and heading its own way. [The analysis of the score identifies this as the fugue's three-voice _stretto_](https://repository.up.ac.za/bitstreams/40ee69ea-f2b7-47d4-817f-060dad6bc788/download).
 
-That is a useful moment to compare with a program. We can describe each part as a list of events with a start time, pitch, and duration. We can scale those durations, reflect the pitch intervals, and place the entries at different starting times. For this passage, count time in sixteenth notes from the start of bar 23:
+Can a program describe that? Yes, without much fuss. Each voice is a list of notes with a starting time, a pitch and a duration. You stretch the durations, reflect the intervals and put each entry in its place. For this passage, let's count in sixteenth notes from the beginning of bar 23:
 
 ```py
 quarter_note = 4
@@ -89,26 +89,26 @@ entry_offsets = {
 }
 ```
 
-The offsets are 0, 4, and 24 sixteenth notes: the alto starts first, the tenor follows a quarter note later, and the soprano enters halfway through bar 24. That little dictionary is a schedule. It tells us when the statements begin, but it does not tell us whether their notes make good counterpoint.
+The numbers that come out are 0, 4 and 24: the alto starts, the tenor enters a quarter note later, and the soprano arrives halfway through bar 24. That dictionary is a guest list with arrival times. It tells you when everyone gets there, but not whether they are going to get along.
 
-But it is not yet a good piece of counterpoint. The voices have to make sense together as they sound at the same time. Their intervals create consonances and dissonances; the dissonances need somewhere to go; each line has to remain singable while contributing to the larger harmony. A program that gets the arithmetic right can still produce a thoroughly disagreeable result. It can be correct in the same way a spreadsheet can be correct about a dinner party and still fail to get invited back.
+And getting along is precisely what counterpoint is about. The voices have to make sense while they all sound at the same time. Consonances and dissonances form between them, the dissonances have to resolve somewhere, and each line must be singable on its own while holding up the harmony of the whole. A program can get every sum right and hand you something frankly dreadful. It is right in the way of the man who splits the dinner bill down to the last cent: the arithmetic is impeccable, and nobody ever invites him again.
 
-## The subject keeps moving
+## The subject won't sit still
 
-The fugue is not a sequence of isolated demonstrations, each followed by a polite pause. Bach groups the music into six stretti, and transformed versions of the subject run through most of the piece. A score analysis notes only brief stretches without the subject: part of bar 18, bars 32–34, and the four-bar coda. The augmented subject also moves successively through the bass, tenor, alto, and soprano, giving the long version a rising path through the texture. [The score-based overview lays out the six stretto groups](https://www.teoria.com/en/articles/kdf/VII/), while [program notes for an organ recording](https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/GOT/booklet-G-49278-2.pdf#page=8) describe the four augmented entries as markers through the dense counterpoint.
+Nor does the fugue stop after each trick so that you can applaud. Bach organises the music in six _stretti_, and the subject, in one version or another, is there almost all the time. One analysis of the score finds only a few short moments without it: part of bar 18, bars 32–34 and the four bars of the coda. Meanwhile, the augmented subject passes from the bass to the tenor, from the tenor to the alto and from the alto to the soprano, like someone climbing the stairs in no hurry whatsoever. [Here you can see the outline of the six _stretti_](https://www.teoria.com/en/articles/kdf/VII/), and [the notes to an organ recording](https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/GOT/booklet-G-49278-2.pdf#page=8) describe those four augmented entries as milestones in the middle of very dense counterpoint.
 
-The long notes do not simply sit on top of faster music like a ruler laid across a desk. They become part of it. One voice may hold a broad version of the subject while others work with shorter forms. Later, another voice takes up the augmented line. The listener can hear the same material change its weight and register without losing its identity.
+Those long notes are no ornament, resting on top of the fast music like a ruler somebody forgot on a desk. They are part of the fabric. One voice holds the broad version of the subject while the others amuse themselves with the short ones, and later it is someone else's turn to carry the long line. You hear the same material change weight and register, and you still recognise it.
 
-## What the code can tell us
+## How far the code gets
 
-A program can make the transformations explicit. It can show that one line is four times the duration of another, or that a sequence of pitches has been inverted around a chosen axis. This is useful, especially when the score is busy and several versions overlap.
+A program is good for laying the transformations out on the table. It can show you that one line lasts four times as long as another, or that a melody has been inverted around an axis. And one is grateful for it, especially when the score is crowded and several versions are piled on top of each other.
 
-But a model always chooses what to keep. Our little Python list keeps pitch and duration. It leaves out the score’s notation, the voices around the subject, the harmony, the tuning, the instrument, and the performer’s decisions about articulation and phrasing. Add more of those details and the model gets richer. It still does not become the composition.
+But every model chooses what to keep. Our little Python list keeps pitch and duration, and leaves out almost everything else: the notation, the other voices, the harmony, the tuning, the instrument, and whatever the player decides about articulation and phrasing. You can keep adding details, and the model will get richer and richer. The piece will still be something else.
 
-Plenty of people can transform a subject. Bach does it and you still hear the same family, while each new version changes the balance of the whole. The arithmetic is straightforward. The musical judgement is the part that refuses to fit in a one-line function.
+Plenty of people can transform a subject. The admirable thing about Bach is that, after so much handling, you still hear the same family, and that each new version shifts the balance of the whole. The sums are easy. The musical judgement is what refuses to fit into a one-line function.
 
-A fugue has structure, and parts of that structure can be modelled. But a fugue is not an algorithm waiting to be run. The code can follow the notes. Bach still gets the last word.
+A fugue has structure, and part of that structure can be modelled. But it is not an algorithm sitting there, waiting for someone to press _Enter_. The code can follow the notes. Bach still has the last word.
 
-_Score: J. S. Bach, *Contrapunctus VII*, BWV 1080/7, bars 1–2 and 50–57. The numbering here follows the [Breitkopf & Härtel edition (1885), transcribed by Mutopia](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=736). Pitches and durations in the excerpt were cross-checked against [Craig Sapp’s Humdrum encoding](https://github.com/craigsapp/art-of-the-fugue/blob/main/kern/artfugue-007.krn)._
+_Score: J. S. Bach, *Contrapunctus VII*, BWV 1080/7, bars 1–2 and 50–57. The numbering here follows the [Breitkopf & Härtel edition (1885), transcribed by Mutopia](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=736). Pitches and durations in the excerpt were cross-checked against [Craig Sapp's Humdrum encoding](https://github.com/craigsapp/art-of-the-fugue/blob/main/kern/artfugue-007.krn)._
 
-_The bar-by-bar account of the early entries and bar 23–24 stretto follows [a score-based study of rhythmic self-similarity in the fugue](https://repository.up.ac.za/bitstreams/40ee69ea-f2b7-47d4-817f-060dad6bc788/download). The six-stretto outline and locations where the subject drops out follow [José Rodríguez Alvira’s analysis](https://www.teoria.com/en/articles/kdf/VII/)._
+_The bar-by-bar account of the early entries and bar 23–24 stretto follows [a score-based study of rhythmic self-similarity in the fugue](https://repository.up.ac.za/bitstreams/40ee69ea-f2b7-47d4-817f-060dad6bc788/download). The six-stretto outline and locations where the subject drops out follow [José Rodríguez Alvira's analysis](https://www.teoria.com/en/articles/kdf/VII/)._
