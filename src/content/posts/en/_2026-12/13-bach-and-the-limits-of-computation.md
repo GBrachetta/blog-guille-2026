@@ -12,7 +12,7 @@ tags:
 ogImage: ../../../../assets/images/2026-12/13.png
 ---
 
-![Image](@/assets/images/2026-12/13.png)
+![A folded sewing pattern showing the subject of Contrapunctus VII in three sizes, S, M and L, with a fold line that produces the inversus. The instructions say: cut four voices, allow extra for ornaments](@/assets/images/2026-12/13.png)
 
 There is something mildly suspicious about a piece of music that can be turned upside down, stretched, compressed, and made to coexist with several versions of itself without falling apart.
 
