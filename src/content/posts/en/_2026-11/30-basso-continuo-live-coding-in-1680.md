@@ -13,7 +13,7 @@ tags:
 ogImage: ../../../../assets/images/2026-11/30.png
 ---
 
-![Line drawing of a harpsichordist in a wig, sweating in front of an enormous sheet of paper with only four bass notes and a few figures on it](@/assets/images/2026-11/30.png)
+![Line drawing of a harpsichordist in a wig, sweating in front of a score that has only the bass line and a few figures](@/assets/images/2026-11/30.png)
 
 If you ever glance over a harpsichordist's shoulder during a concert, you might think they brought the wrong score.
 
