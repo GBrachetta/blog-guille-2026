@@ -50,7 +50,7 @@ export default defineConfig({
         rehypeInlineToc,
         rehypeCallouts,
         rehypeTableWrapper,
-        rehypeExternalLinks(),
+        rehypeExternalLinks,
       ],
     }),
     shikiConfig: {
